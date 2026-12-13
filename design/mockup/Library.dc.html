@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Exercises by muscle</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Barlow:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0F1113}
+a{color:#C8F03C}a:hover{color:#E1FF7A}
+button,input{font-family:inherit}
+input::placeholder{color:#848C94}
+</style>
+</helmet>
+<div style="width: 390px; height: 900px; box-sizing: border-box; background: #0F1113; color: #F2F3F1; font-family: 'Barlow', sans-serif; display: flex; flex-direction: column">
+  <div style="flex: 1; display: flex; flex-direction: column; padding: 20px 20px 16px; min-height: 0">
+    <h1 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 36px; line-height: 1.05">Exercises</h1>
+
+    <nav aria-label="Browse exercises" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; margin-top: 14px; padding: 4px; border-radius: 14px; background: #181B1F">
+      <span aria-current="page" style="height: 40px; border-radius: 10px; background: #2C3136; color: #F2F3F1; font-size: 15px; font-weight: 700; display: flex; align-items: center; justify-content: center">By muscle</span>
+      <a href="Machines.dc.html" style="height: 40px; border-radius: 10px; color: #9BA3AB; font-size: 15px; font-weight: 600; display: flex; align-items: center; justify-content: center; text-decoration: none">By machine</a>
+    </nav>
+
+    <label style="display: flex; align-items: center; gap: 10px; height: 48px; margin-top: 14px; padding: 0 14px; border-radius: 14px; background: #181B1F; color: #9BA3AB">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4 4"></path></svg>
+      <span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Search exercises</span>
+      <input type="search" placeholder="Search an exercise or a machine" style="flex: 1; min-width: 0; height: 44px; border: none; background: transparent; color: #F2F3F1; font-size: 16px; outline: none">
+    </label>
+
+    <div style="display: flex; gap: 8px; margin: 12px -20px 0; padding: 0 20px; overflow-x: auto; white-space: nowrap">
+      <button type="button" aria-pressed="true" style="flex-shrink: 0; height: 40px; padding: 0 16px; border-radius: 20px; border: none; background: {{accent}}; color: #12150A; font-size: 14px; font-weight: 700; cursor: pointer">All</button>
+      <button type="button" aria-pressed="false" style="flex-shrink: 0; height: 40px; padding: 0 16px; border-radius: 20px; border: none; background: #181B1F; color: #F2F3F1; font-size: 14px; font-weight: 600; cursor: pointer">Machine</button>
+      <button type="button" aria-pressed="false" style="flex-shrink: 0; height: 40px; padding: 0 16px; border-radius: 20px; border: none; background: #181B1F; color: #F2F3F1; font-size: 14px; font-weight: 600; cursor: pointer">Cable</button>
+      <button type="button" aria-pressed="false" style="flex-shrink: 0; height: 40px; padding: 0 16px; border-radius: 20px; border: none; background: #181B1F; color: #F2F3F1; font-size: 14px; font-weight: 600; cursor: pointer">Dumbbell</button>
+      <button type="button" aria-pressed="false" style="flex-shrink: 0; height: 40px; padding: 0 16px; border-radius: 20px; border: none; background: #181B1F; color: #F2F3F1; font-size: 14px; font-weight: 600; cursor: pointer">Barbell</button>
+      <button type="button" aria-pressed="false" style="flex-shrink: 0; height: 40px; padding: 0 16px; border-radius: 20px; border: none; background: #181B1F; color: #F2F3F1; font-size: 14px; font-weight: 600; cursor: pointer">Bodyweight</button>
+    </div>
+
+    <section style="margin-top: 20px">
+      <h2 style="margin: 0 0 8px; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #9BA3AB; font-weight: 700">Upper body</h2>
+      <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+        <button type="button" style="height: 56px; border-radius: 14px; border: none; background: #181B1F; color: #F2F3F1; font-size: 15px; font-weight: 600; text-align: left; padding: 0 14px; cursor: pointer">Chest</button>
+        <a href="Exercise.dc.html" style="height: 56px; border-radius: 14px; background: #181B1F; color: #F2F3F1; font-size: 15px; font-weight: 600; padding: 0 14px; display: flex; align-items: center; text-decoration: none">Back</a>
+        <button type="button" style="height: 56px; border-radius: 14px; border: none; background: #181B1F; color: #F2F3F1; font-size: 15px; font-weight: 600; text-align: left; padding: 0 14px; cursor: pointer">Shoulders</button>
+        <button type="button" style="height: 56px; border-radius: 14px; border: none; background: #181B1F; color: #F2F3F1; font-size: 15px; font-weight: 600; text-align: left; padding: 0 14px; cursor: pointer">Biceps</button>
+        <button type="button" style="height: 56px; border-radius: 14px; border: none; background: #181B1F; color: #F2F3F1; font-size: 15px; font-weight: 600; text-align: left; padding: 0 14px; cursor: pointer">Triceps</button>
+        <button type="button" style="height: 56px; border-radius: 14px; border: none; background: #181B1F; color: #F2F3F1; font-size: 15px; font-weight: 600; text-align: left; padding: 0 14px; cursor: pointer">Forearms</button>
+      </div>
+    </section>
+
+    <section style="margin-top: 16px">
+      <h2 style="margin: 0 0 8px; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #9BA3AB; font-weight: 700">Core</h2>
+      <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+        <button type="button" style="height: 56px; border-radius: 14px; border: none; background: #181B1F; color: #F2F3F1; font-size: 15px; font-weight: 600; text-align: left; padding: 0 14px; cursor: pointer">Abs</button>
+        <button type="button" style="height: 56px; border-radius: 14px; border: none; background: #181B1F; color: #F2F3F1; font-size: 15px; font-weight: 600; text-align: left; padding: 0 14px; cursor: pointer">Obliques</button>
+        <button type="button" style="height: 56px; border-radius: 14px; border: none; background: #181B1F; color: #F2F3F1; font-size: 15px; font-weight: 600; text-align: left; padding: 0 14px; cursor: pointer">Lower back</button>
+      </div>
+    </section>
+
+    <section style="margin-top: 16px">
+      <h2 style="margin: 0 0 8px; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #9BA3AB; font-weight: 700">Lower body</h2>
+      <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+        <button type="button" style="height: 56px; border-radius: 14px; border: none; background: #181B1F; color: #F2F3F1; font-size: 15px; font-weight: 600; text-align: left; padding: 0 14px; cursor: pointer">Glutes</button>
+        <button type="button" style="height: 56px; border-radius: 14px; border: none; background: #181B1F; color: #F2F3F1; font-size: 15px; font-weight: 600; text-align: left; padding: 0 14px; cursor: pointer">Quads</button>
+        <button type="button" style="height: 56px; border-radius: 14px; border: none; background: #181B1F; color: #F2F3F1; font-size: 15px; font-weight: 600; text-align: left; padding: 0 14px; cursor: pointer">Hamstrings</button>
+        <button type="button" style="height: 56px; border-radius: 14px; border: none; background: #181B1F; color: #F2F3F1; font-size: 15px; font-weight: 600; text-align: left; padding: 0 14px; cursor: pointer">Calves</button>
+        <button type="button" style="height: 56px; border-radius: 14px; border: none; background: #181B1F; color: #F2F3F1; font-size: 15px; font-weight: 600; text-align: left; padding: 0 14px; cursor: pointer">Inner thigh</button>
+        <button type="button" style="height: 56px; border-radius: 14px; border: none; background: #181B1F; color: #F2F3F1; font-size: 15px; font-weight: 600; text-align: left; padding: 0 14px; cursor: pointer">Outer thigh</button>
+      </div>
+    </section>
+
+    <section style="margin-top: 16px">
+      <h2 style="margin: 0 0 8px; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #9BA3AB; font-weight: 700">More</h2>
+      <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+        <button type="button" style="height: 56px; border-radius: 14px; border: none; background: #181B1F; color: #F2F3F1; font-size: 15px; font-weight: 600; text-align: left; padding: 0 14px; cursor: pointer">Cardio</button>
+        <button type="button" style="height: 56px; border-radius: 14px; border: none; background: #181B1F; color: #F2F3F1; font-size: 15px; font-weight: 600; text-align: left; padding: 0 14px; cursor: pointer">Stretching</button>
+        <button type="button" style="height: 56px; border-radius: 14px; border: none; background: #181B1F; color: #F2F3F1; font-size: 15px; font-weight: 600; text-align: left; padding: 0 14px; cursor: pointer">Full body</button>
+      </div>
+    </section>
+  </div>
+
+  <nav aria-label="Main" style="height: 72px; flex-shrink: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid #23272C; background: #14171A">
+    <a href="Today.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #8C949C; font-size: 12px; font-weight: 600">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5v11M17.5 6.5v11M3.5 9v6M20.5 9v6M6.5 12h11"></path></svg>
+      <span>Today</span>
+    </a>
+    <a href="Plan.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #8C949C; font-size: 12px; font-weight: 600">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg>
+      <span>Plan</span>
+    </a>
+    <a href="Library.dc.html" aria-current="page" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: {{accent}}; font-size: 12px; font-weight: 700">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1.5"></rect><rect x="13" y="4" width="7" height="7" rx="1.5"></rect><rect x="4" y="13" width="7" height="7" rx="1.5"></rect><rect x="13" y="13" width="7" height="7" rx="1.5"></rect></svg>
+      <span>Exercises</span>
+    </a>
+    <a href="Progress.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #8C949C; font-size: 12px; font-weight: 600">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16"></path><path d="M5 15l4-4 3 3 6-7"></path><path d="M14 7h4v4"></path></svg>
+      <span>Progress</span>
+    </a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#C8F03C","options":["#C8F03C","#FF7A3D","#3DD9EB","#B69CFF"]},"$preview":{"width":390,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { accent: this.props.accent ?? '#C8F03C' };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,1228 @@
+# French exercise names (id<TAB>name). The dataset only has English names.
+# Hand-translated; the common exercises are in curated.json instead.
+0001	Relevé de buste 3/4
+0002	Flexion latérale à 45°
+0003	Crunch vélo
+0006	Touchers de talons alternés
+0007	Tirage vertical alterné
+0009	Dips pectoraux assistés (à genoux)
+0010	Relevé de genoux suspendu assisté avec lancer
+0011	Relevé de genoux suspendu assisté
+0012	Relevé de jambes allongé assisté avec lancer latéral
+0013	Relevé de jambes allongé assisté avec lancer
+0014	Rotation russe assistée
+0015	Traction assistée prise serrée parallèle
+0016	Ischios assistés allongé sur le ventre
+0018	Extension triceps debout assistée (avec serviette)
+0019	Dips triceps assistés (à genoux)
+0020	Planche d'équilibre
+0022	Pull-over puis développé à la barre
+0023	Curl biceps alterné à la barre
+0024	Squat avant sur banc à la barre
+0026	Squat sur banc à la barre
+0028	Épaulé-développé à la barre
+0029	Squat avant à la barre, prise d'épaulé
+0030	Développé couché prise serrée à la barre
+0033	Développé décliné à la barre
+0034	Pull-over bras fléchis décliné à la barre
+0035	Développé décliné prise serrée vers le front
+0036	Développé décliné prise large à la barre
+0037	Pull-over décliné prise large à la barre
+0038	Curl traîné à la barre (drag curl)
+0039	Squat avant barre sur la poitrine
+0040	Élévation frontale et pull-over à la barre
+0041	Élévation frontale à la barre
+0042	Squat avant à la barre
+0044	Good morning à la barre
+0045	Développé guillotine à la barre
+0046	Hack squat à la barre
+0048	Développé incliné prise inversée à la barre
+0049	Rowing incliné à la barre
+0050	Élévation des épaules sur banc incliné à la barre
+0051	Squat Jefferson à la barre
+0052	Développé JM à la barre
+0053	Squat sauté à la barre
+0054	Fente à la barre
+0055	Développé allongé prise serrée à la barre
+0056	Extension triceps allongé prise serrée à la barre
+0057	Extension allongé à la barre
+0058	Élévation de bassin allongé à la barre
+0059	Curl pupitre allongé à la barre
+0061	Extension triceps allongé à la barre
+0063	Squat pieds serrés à la barre
+0064	Rowing buste penché à un bras à la barre
+0065	Développé au sol à un bras à la barre
+0066	Soulevé de terre latéral à un bras à la barre
+0067	Arraché à un bras à la barre
+0068	Squat sur une jambe à la barre
+0069	Squat bras tendus au-dessus de la tête (overhead squat)
+0070	Curl pupitre à la barre
+0071	Relevé de buste avec développé à la barre
+0072	Curl incliné sur le ventre à la barre
+0073	Pull-over à la barre
+0074	Rack pull (soulevé de terre partiel)
+0075	Élévation arrière d'épaules à la barre
+0076	Rowing arrière d'épaules à la barre
+0077	Fente arrière à la barre v2
+0078	Fente arrière à la barre
+0079	Curl poignets prise inversée à la barre v2
+0080	Curl prise inversée à la barre
+0081	Curl pupitre prise inversée à la barre
+0082	Curl poignets prise inversée à la barre
+0083	Roulé abdominal à la barre depuis un banc
+0084	Roulé abdominal à la barre
+0086	Développé militaire derrière la nuque assis à la barre
+0087	Développé Bradford assis à la barre
+0088	Mollets assis à la barre
+0089	Curl concentré assis prise serrée à la barre
+0090	Good morning assis à la barre
+0091	Développé au-dessus de la tête assis à la barre
+0092	Extension triceps au-dessus de la tête assis à la barre
+0094	Rotation du buste assis à la barre
+0095	Shrug à la barre
+0096	Flexion latérale à la barre v2
+0097	Fente latérale à la barre v2
+0098	Fente latérale à la barre
+0099	Squat bulgare à la barre
+0100	Skieur à la barre
+0101	Squat explosif à la barre
+0102	Squat à genoux à la barre
+0103	Roulé abdominal debout à la barre
+0104	Curl poignets derrière le dos à la barre
+0105	Développé Bradford debout à la barre
+0106	Curl prise serrée debout à la barre
+0107	Élévation frontale au-dessus de la tête à la barre
+0108	Mollets debout à la barre
+0109	Extension triceps au-dessus de la tête debout à la barre
+0110	Curl prise inversée debout à la barre
+0111	Mollets debout en balancier à la barre
+0112	Rotation du buste debout à la barre
+0113	Curl prise large debout à la barre
+0114	Montée sur banc à la barre
+0115	Good morning jambes tendues à la barre
+0116	Soulevé de terre jambes tendues à la barre
+0117	Soulevé de terre sumo à la barre
+0118	Rowing buste penché prise inversée à la barre
+0119	Tirage menton à la barre v2
+0120	Tirage menton à la barre
+0121	Tirage menton à la barre v3
+0122	Développé couché prise large à la barre
+0123	Tirage menton prise large à la barre
+0124	Squat pieds écartés à la barre
+0125	Curl poignets à la barre v2
+0126	Curl poignets à la barre
+0127	Squat Zercher à la barre
+0128	Cordes ondulatoires (battle ropes)
+0130	Extension de hanches sur banc
+0137	Body-up (planche vers bras tendus)
+0138	Bottoms-up (relevé de bassin)
+0139	Traction prise serrée biceps
+0140	Traction biceps
+0148	Développé épaules alterné à la poulie
+0149	Extension triceps alternée à la poulie
+0151	Développé couché à la poulie
+0152	Extension triceps concentrée à la poulie (sur le genou)
+0153	Tirage vertical au vis-à-vis
+0154	Oiseau au vis-à-vis
+0155	Écarté au vis-à-vis (variante)
+0157	Soulevé de terre à la poulie
+0158	Écarté décliné à la poulie
+0159	Rowing assis décliné prise large à la poulie
+0160	Rowing assis au sol prise large à la poulie
+0161	Élévation vers l'avant à la poulie
+0162	Élévation frontale à la poulie
+0164	Élévation frontale des épaules à la poulie
+0165	Curl marteau à la corde (poulie)
+0167	Tirage haut à genoux à la poulie
+0168	Adduction de hanche à la poulie
+0169	Développé incliné à la poulie
+0170	Écarté incliné à la poulie (sur swiss ball)
+0171	Écarté incliné à la poulie
+0172	Pushdown incliné à la poulie
+0173	Extension triceps inclinée à la poulie
+0174	Rotation judo à la poulie
+0176	Extension triceps à genoux à la poulie
+0177	Tirage vertical à la corde (poulie)
+0179	Écarté poulie basse
+0180	Rowing assis poulie basse
+0182	Curl allongé prise serrée à la poulie
+0184	Pull-over allongé à la corde (poulie)
+0185	Écarté allongé à la poulie
+0186	Extension triceps allongé à la poulie v2
+0188	Écarté poulie à mi-hauteur
+0189	Rowing buste penché à un bras à la poulie
+0190	Curl à un bras à la poulie
+0191	Élévation latérale buste penché à un bras à la poulie
+0192	Élévation latérale à un bras à la poulie
+0193	Tirage haut à un bras à genoux, dos droit (poulie)
+0195	Curl pupitre à la poulie
+0196	Pull-through à la corde (poulie)
+0197	Tirage vertical (barre pro lat)
+0198	Tirage vertical à la poulie
+0199	Pull-over bras tendus à la poulie v2
+0202	Rowing arrière d'épaules à la poulie (poignées)
+0204	Extension triceps arrière à la poulie
+0205	Tirage vertical arrière à la poulie
+0206	Curl prise inversée à la poulie
+0207	Extension triceps prise inversée à la poulie
+0208	Tirage haut assis prise inversée, dos droit (poulie)
+0209	Curl pupitre prise inversée à la poulie
+0210	Curl poignets prise inversée à la poulie
+0211	Rotation russe à la poulie (sur swiss ball)
+0212	Crunch assis à la poulie
+0213	Tirage haut assis (poignée en V)
+0214	Rowing assis alterné à un bras à la poulie
+0215	Oiseau assis à la poulie
+0216	Rotation interne d'épaule assis à la poulie
+0218	Rowing assis prise large à la poulie
+0219	Développé épaules à la poulie
+0220	Shrug à la poulie
+0221	Crunch latéral à la poulie (sur bosu)
+0222	Flexion latérale à la poulie
+0223	Crunch latéral à la poulie
+0224	Curl poignets derrière le dos à la poulie
+0225	Oiseau haut au vis-à-vis debout
+0226	Crunch debout à la poulie
+0229	Curl intérieur debout à la poulie
+0230	Rotation montante debout à la poulie
+0231	Extension triceps debout à un bras à la poulie
+0232	Tirage vertical debout à la corde (poulie)
+0233	Rowing arrière d'épaules debout à la corde (poulie)
+0234	Rowing debout à la poulie (poignée en V)
+0235	Rotation externe d'épaule debout à la poulie
+0236	Rowing debout avec rotation (poignée en V)
+0237	Pull-over bras tendus à la corde (poulie haute)
+0239	Rowing assis dos droit à la poulie
+0240	Oiseau allongé sur le dos à la poulie
+0241	Extension triceps à la poulie (poignée en V)
+0242	Crunch inversé groupé à la poulie
+0243	Rotation du buste à la poulie
+0244	Tirage avec rotation à la poulie
+0246	Tirage menton à la poulie
+0247	Curl poignets à la poulie
+0248	Rowing allongé à la barre cambrée
+0251	Dips pectoraux
+0253	Traction supination (prise parallèle serrée)
+0257	Cercles de genoux (étirement)
+0258	Pompes en horloge
+0259	Pompe prise serrée
+0260	Cocons (crunch complet)
+0262	Crunch croisé
+0267	Crunch (bras au-dessus de la tête)
+0271	Crunch (sur swiss ball)
+0272	Crunch (sur swiss ball, bras tendus)
+0277	Crunch décliné
+0279	Pompe déclinée
+0282	Relevé de buste décliné
+0283	Pompe diamant
+0284	Mollets à l'âne (donkey calf raise)
+0285	Curl biceps alterné aux haltères
+0286	Développé latéral alterné aux haltères
+0287	Développé Arnold aux haltères v2
+0288	Pull-over circulaire à l'haltère
+0290	Développé assis sur banc aux haltères
+0291	Squat sur banc aux haltères
+0293	Rowing buste penché aux haltères
+0295	Épaulé aux haltères
+0296	Développé prise serrée aux haltères
+0297	Curl concentré à l'haltère
+0298	Curl marteau croisé aux haltères
+0299	Développé cubain aux haltères
+0300	Soulevé de terre aux haltères
+0301	Développé décliné aux haltères
+0302	Écarté décliné aux haltères
+0303	Développé décliné prise marteau aux haltères
+0304	Shrug décliné aux haltères v2
+0305	Shrug décliné aux haltères
+0306	Extension triceps déclinée aux haltères
+0307	Écarté décliné avec rotation aux haltères
+0309	Élévation frontale aux haltères v2
+0310	Élévation frontale aux haltères
+0311	Élévation latérale pouces vers le haut aux haltères
+0312	Curl marteau aux haltères v2
+0316	Écarté incliné en brasse aux haltères
+0317	Curl incliné aux haltères v2
+0318	Curl incliné aux haltères (variante)
+0319	Écarté incliné aux haltères
+0320	Curl marteau incliné aux haltères
+0321	Développé incliné prise marteau aux haltères
+0322	Curl incliné intérieur aux haltères
+0323	Élévation latérale inclinée à un bras à l'haltère
+0324	Développé incliné paumes face à face aux haltères
+0325	Élévation inclinée aux haltères
+0326	Oiseau incliné aux haltères
+0327	Rowing incliné aux haltères
+0328	Élévation des épaules sur banc incliné aux haltères
+0329	Shrug incliné aux haltères
+0330	Extension triceps inclinée aux haltères
+0331	Écarté incliné avec rotation aux haltères
+0332	Croix de fer aux haltères
+0335	Élévation latérale puis frontale aux haltères
+0337	Extension triceps allongé vers le visage à l'haltère
+0338	Développé coudes allongé aux haltères
+0339	Leg curl allongé à l'haltère
+0340	Développé couché prise marteau aux haltères
+0341	Oiseau allongé à un bras à l'haltère
+0342	Développé allongé à un bras à l'haltère v2
+0343	Développé allongé à un bras à l'haltère
+0344	Extension triceps allongé à un bras, prise pronation
+0345	Élévation arrière allongé à un bras à l'haltère
+0346	Extension triceps allongé à un bras, prise supination
+0347	Pronation allongé à l'haltère
+0348	Élévation arrière allongé aux haltères
+0349	Supination allongé à l'haltère
+0350	Curl allongé sur le dos aux haltères
+0352	Développé couché prise neutre aux haltères
+0353	Curl concentré à un bras (sur swiss ball)
+0354	Kickback à un bras à l'haltère
+0355	Élévation latérale à un bras à l'haltère
+0356	Élévation latérale à un bras avec appui
+0358	Curl poignet prise inversée à un bras
+0359	Oiseau à un bras avec appui
+0360	Développé épaule à un bras à l'haltère v2
+0361	Développé épaule à un bras à l'haltère
+0362	Extension triceps à un bras (sur banc)
+0363	Tirage menton à un bras à l'haltère
+0364	Curl poignet à un bras à l'haltère
+0365	Curl poignets prise neutre sur banc
+0366	Curl poignet prise neutre à un bras sur banc
+0367	Curl poignet à un bras sur banc
+0368	Curl poignets prise inversée sur banc
+0369	Curl poignets sur banc aux haltères
+0370	Curl marteau pupitre aux haltères
+0371	Squat sauté aux haltères
+0372	Curl pupitre aux haltères
+0373	Extension triceps prise pronation aux haltères
+0374	Curl incliné sur le ventre aux haltères
+0375	Pull-over à l'haltère
+0376	Élévation aux haltères
+0377	Rowing arrière d'épaules aux haltères
+0378	Oiseau aux haltères (variante)
+0379	Oiseau aux haltères (tête en appui)
+0380	Élévation arrière aux haltères
+0381	Fente arrière aux haltères
+0382	Curl biceps prise inversée aux haltères
+0384	Curl pupitre prise inversée aux haltères
+0385	Curl poignets prise inversée aux haltères
+0386	Oiseau avec rotation aux haltères
+0387	Élévation frontale alternée assis aux haltères
+0388	Développé alterné assis aux haltères
+0389	Extension triceps assis sur banc à l'haltère
+0390	Curl biceps assis (sur swiss ball)
+0391	Curl assis aux haltères
+0392	Élévation frontale assis aux haltères
+0393	Curl biceps intérieur assis aux haltères
+0394	Kickback assis aux haltères
+0395	Élévation latérale assis aux haltères v2
+0396	Élévation latérale assis aux haltères
+0397	Curl poignets prise neutre assis
+0398	Kickback à un bras assis à l'haltère
+0399	Rotation à un bras assis à l'haltère
+0400	Mollet assis sur une jambe à l'haltère
+0401	Curl poignets paumes vers le haut assis
+0402	Curl pupitre assis aux haltères
+0403	Curl concentré prise inversée assis
+0404	Développé épaules assis prise neutre aux haltères
+0407	Flexion latérale à l'haltère
+0408	Élévation latérale allongé sur le côté
+0409	Mollet sur une jambe à l'haltère
+0411	Squat sur une jambe aux haltères
+0413	Squat aux haltères
+0414	Développé alterné debout aux haltères
+0415	Élévation alternée debout aux haltères
+0416	Curl biceps debout aux haltères
+0418	Curl concentré debout à l'haltère
+0419	Élévation frontale au-dessus de la tête debout
+0420	Kickback debout aux haltères
+0421	Curl concentré à un bras debout
+0422	Curl à un bras debout (sur banc incliné)
+0423	Extension à un bras debout à l'haltère
+0424	Développé à un bras prise neutre debout
+0425	Curl prise inversée à un bras debout
+0426	Développé épaules debout aux haltères
+0427	Développé épaules prise neutre debout
+0428	Curl pupitre debout aux haltères
+0429	Curl prise inversée debout aux haltères
+0430	Extension triceps debout à l'haltère
+0432	Soulevé de terre jambes raides aux haltères
+0433	Pull-over bras tendus à l'haltère
+0434	Soulevé de terre jambes tendues aux haltères
+0436	Développé Tate aux haltères
+0437	Tirage menton aux haltères
+0438	Développé en W aux haltères
+0439	Curl Zottman aux haltères
+0443	Coude-genou
+0445	Développé anti-gravité à la barre EZ
+0446	Curl prise serrée à la barre EZ
+0448	Développé décliné prise serrée vers le visage (barre EZ)
+0449	Extension triceps inclinée à la barre EZ
+0450	Développé JM à la barre EZ
+0451	Curl prise inversée à la barre EZ
+0452	Curl pupitre prise inversée à la barre EZ
+0453	Extension triceps assis à la barre EZ
+0454	Curl araignée à la barre EZ
+0455	Curl des doigts
+0456	Relevé de buste jambes fléchies
+0457	Relevé de buste bras tendus
+0458	Écarté au sol à la barre
+0459	Battements de jambes
+0464	Gainage avec rotation
+0466	Traction sternum Gironda
+0467	Traction gorille
+0469	Crunch de l'aine
+0471	Pompe en équilibre sur les mains
+0473	Pike suspendu
+0474	Relevé de bassin jambes tendues suspendu
+0475	Relevé de jambes tendues suspendu
+0476	Relevé de bassin jambes tendues avec rotation, suspendu
+0484	Relevé de bassin (genoux fléchis)
+0488	Hyperextension (sur banc)
+0490	Pompe inclinée prise serrée
+0491	Relevé de bassin incliné (jambes tendues)
+0492	Pompe inclinée avec saut en contrebas
+0493	Pompe inclinée
+0494	Pompe inclinée prise inversée
+0495	Relevé de buste incliné avec rotation
+0496	Leg curl inversé (appui sur banc)
+0497	Rowing inversé v2
+0498	Rowing inversé avec sangles
+0499	Rowing inversé (tirage au poids du corps)
+0500	Essuie-glaces isométriques
+0501	Burpee jumping jack
+0507	Relevé de buste en canif
+0508	Relevé de buste Janda
+0513	Squat sauté v2
+0514	Squat sauté
+0517	Moulin avancé à la kettlebell
+0518	Épaulé alterné depuis la suspension (kettlebell)
+0519	Développé alterné au sol (kettlebell)
+0520	Développé alterné à la kettlebell
+0521	Rowing renegade alterné (kettlebell)
+0522	Rowing alterné à la kettlebell
+0523	Développé Arnold à la kettlebell
+0524	Développé penché à la kettlebell
+0525	Épaulé bottoms-up depuis la suspension (kettlebell)
+0526	Double épaulé alterné depuis la suspension (kettlebell)
+0527	Double jeté à la kettlebell
+0528	Double push press à la kettlebell
+0529	Double arraché à la kettlebell
+0530	Double moulin à la kettlebell
+0531	Développé à un bras au sol, amplitude complète (kettlebell)
+0532	Huit à la kettlebell
+0533	Squat avant à la kettlebell
+0534	Squat gobelet à la kettlebell
+0535	Épaulé depuis la suspension (kettlebell)
+0536	Fente avec passage sous la jambe (kettlebell)
+0537	Épaulé-jeté à un bras (kettlebell)
+0538	Jeté à un bras à la kettlebell
+0539	Développé militaire latéral à un bras (kettlebell)
+0540	Push press à un bras (kettlebell)
+0541	Rowing à un bras à la kettlebell
+0542	Arraché à un bras à la kettlebell
+0543	Pirate supper legs (kettlebell)
+0544	Squat pistol à la kettlebell
+0545	Pompe pliométrique sur kettlebell
+0546	Développé assis à la kettlebell
+0547	Développé en balancier (kettlebell)
+0548	Tirage haut sumo à la kettlebell
+0550	Thruster à la kettlebell
+0551	Turkish get-up à la kettlebell (style squat)
+0552	Épaulé à deux bras (kettlebell)
+0553	Développé militaire à deux bras (kettlebell)
+0554	Moulin à la kettlebell
+0555	Kick out assis
+0558	Muscle-up avec élan (kipping)
+0562	Landmine 180
+0570	Ramené de jambes sur banc plat
+0571	Rowing assis alterné prise serrée (machine)
+0572	Traction supination assistée (machine)
+0574	Rowing buste penché à la machine
+0575	Curl biceps à la machine
+0578	Soulevé de terre à la machine
+0579	Tirage vertical avant à la machine
+0580	Shrug sans prise à la machine
+0582	Leg curl à genoux à la machine
+0583	Rotation à genoux à la machine
+0588	Rowing assis prise serrée à la machine
+0589	Rowing buste penché à un bras (machine)
+0591	Dips triceps prise pronation à la machine
+0593	Reverse hyperextension à la machine
+0600	Relevé de jambes crunch assis à la machine
+0601	Oiseau à la machine (prise neutre)
+0604	Shrug à la machine
+0607	Extension triceps à la machine
+0609	London bridge (corde)
+0613	Étirement des quadriceps allongé sur le côté
+0624	Chaise contre le mur
+0627	Traction prise mixte
+0628	Marche du monstre
+0631	Muscle-up
+0634	Crunch négatif
+0635	Crunch obliques au sol
+0636	Curl marteau à la barre olympique
+0637	Extension triceps à la barre olympique
+0638	Traction supination à un bras
+0639	Dips à un bras
+0640	Lancer à un bras (médecine-ball)
+0641	Otis up
+0642	Pompe avec coup de pied extérieur
+0643	Étirement des triceps au-dessus de la tête
+0648	Épaulé en puissance (power clean)
+0650	Ramené de genoux (sur swiss ball)
+0651	Traction prise neutre
+0653	Pompe (sur bosu)
+0655	Pompe (sur swiss ball)
+0656	Pompe (sur swiss ball, variante)
+0658	Pompe contre le mur v2
+0660	Pompe prise serrée sur haltère
+0661	Pompe avec coup de pied intérieur
+0663	Pompe sur médecine-ball
+0664	Pompe puis gainage latéral
+0666	Pompe avec bras levé
+0668	Pont arrière décliné
+0669	Étirement de l'arrière de l'épaule
+0670	Traction arrière
+0672	Dips inversés
+0673	Tirage vertical prise inversée à la machine
+0674	Traction prise inversée
+0675	Reverse hyperextension (sur swiss ball)
+0677	Dips aux anneaux
+0678	Traction Rocky
+0680	Montée de corde
+0684	Course (avec matériel)
+0685	Course
+0688	Traction scapulaire
+0689	Relevé de jambes assis
+0690	Étirement du bas du dos assis
+0691	Crunch latéral assis (contre le mur)
+0696	Leg curl inversé auto-assisté (au sol)
+0697	Leg curl inversé auto-assisté
+0699	Pompe avec toucher d'épaule
+0705	Gainage latéral v2
+0709	Élévation latérale de hanche (aux barres parallèles)
+0710	Abduction de hanche sur le côté
+0716	Étirement latéral du cou
+0717	Pompe latérale
+0720	Traction d'un côté à l'autre
+0721	Étirement latéral du poignet
+0725	Pompe sur un bras
+0727	Mollet sur une jambe (sur un haltère)
+0730	Glissé sur une jambe
+0735	Relevé de buste v2
+0738	Mollets à la presse inclinée à 45°
+0740	Presse à cuisses 45°, pieds écartés
+0741	Hack squat pieds serrés
+0742	Mollets inclinés vers l'avant (machine)
+0744	Squat allongé à la machine
+0746	Shrug derrière le dos à la Smith machine
+0747	Développé derrière la nuque à la Smith machine
+0748	Développé couché à la Smith machine
+0749	Good morning genoux fléchis à la Smith machine
+0750	Squat sur chaise à la Smith machine
+0751	Développé couché prise serrée à la Smith machine
+0752	Soulevé de terre à la Smith machine
+0753	Développé décliné à la Smith machine
+0754	Développé décliné prise inversée à la Smith machine
+0755	Hack squat à la Smith machine
+0756	Relevé de bassin à la Smith machine
+0757	Développé incliné à la Smith machine
+0758	Développé incliné prise inversée à la Smith machine
+0759	Élévation des épaules sur banc incliné à la Smith machine
+0760	Presse à cuisses à la Smith machine
+0761	Rowing prise serrée à la Smith machine
+0762	Rowing arrière d'épaules à la Smith machine
+0763	Mollets inversés à la Smith machine
+0764	Développé prise inversée à la Smith machine
+0765	Développé épaules assis à la Smith machine
+0766	Développé épaules à la Smith machine
+0767	Shrug à la Smith machine
+0768	Squat bulgare à la Smith machine
+0769	Fente de sprinteur à la Smith machine
+0771	Curl poignets derrière le dos à la Smith machine
+0772	Développé militaire derrière la nuque à la Smith machine
+0773	Mollets debout à la Smith machine
+0774	Développé militaire debout à la Smith machine
+0775	Tirage menton à la Smith machine
+0776	Tirage d'arraché
+0777	Lanceur de sorts (haltères)
+0778	Pompe araignée en rampant
+0786	Squat jeté
+0788	Développé derrière la nuque debout
+0794	Étirement latéral debout
+0795	Leg curl debout sur une jambe
+0796	Roulé abdominal debout
+0803	Pompe superman
+0805	Chute abdominale en suspension
+0806	Pompe en suspension
+0807	Crunch inversé en suspension
+0808	Rowing en suspension
+0809	Fente bulgare en suspension
+0811	Soulevé de terre à la barre hexagonale
+0812	Dips triceps (pied de banc)
+0813	Dips triceps (entre deux bancs)
+0815	Dips triceps au sol
+0816	Développé triceps
+0817	Étirement des triceps
+0818	Tirage vertical prise parallèle (poignée double)
+0826	Relevé de jambes vertical (aux barres parallèles)
+0830	Dips sur banc lesté
+0832	Crunch lesté
+0833	Mollets à l'âne lestés
+0834	Élévation frontale lestée
+0835	Hyperextension lestée (sur swiss ball)
+0840	Crunch bras tendus lesté (sur swiss ball)
+0841	Traction lestée
+0844	Cercles de bras lestés
+0845	Rotation russe lestée (jambes levées)
+0846	Rotation russe lestée
+0847	Curl biceps assis lesté (sur swiss ball)
+0849	Rotation assis lestée (sur swiss ball)
+0850	Flexion latérale lestée (sur swiss ball)
+0851	Sissy squat lesté
+0852	Squat lesté
+0853	Curl debout lesté
+0854	Serrage des mains debout lesté
+0856	Développé Svend (disque)
+0857	Roue abdominale
+0858	Sprints aller-retour
+0859	Enrouleur de poignets
+0860	Kickback à la poulie
+0862	Rotation du buste à la poulie (haut-bas)
+0863	Rotation externe d'épaule allongé à l'haltère
+0864	Rotation externe d'épaule debout à l'haltère
+0865	Relevé de jambes et de bassin allongé
+0866	Relevé de jambes et de bassin suspendu lesté
+0869	Développé épaules à la machine v2
+0870	Butt-ups (relevé de bassin en planche)
+0871	Crunch groupé
+0872	Crunch inversé
+0873	Crunch inversé à la poulie
+0874	Crunch debout à la corde (poulie)
+0968	Curl biceps alterné à l'élastique
+0969	V-up alterné à l'élastique
+0970	Traction assistée à l'élastique
+0971	Roue abdominale assistée à l'élastique
+0972	Crunch vélo à l'élastique
+0974	Tirage vertical prise serrée à l'élastique
+0975	Pompe prise serrée à l'élastique
+0976	Curl concentré à l'élastique
+0977	Élévation frontale et latérale à l'élastique
+0978	Élévation frontale à l'élastique
+0979	Pallof press horizontal à l'élastique
+0980	Extension de hanche buste penché à l'élastique
+0981	Relevé de buste en canif à l'élastique
+0983	Tirage à un bras à genoux à l'élastique
+0984	Rotation interne de hanche allongé à l'élastique
+0985	Crunch avec rotation à genoux à l'élastique
+0986	Curl biceps au-dessus de la tête à un bras (élastique)
+0987	Fente bulgare à un bras à l'élastique
+0988	Rowing bas à un bras debout à l'élastique
+0989	Développé pectoral à un bras avec rotation (élastique)
+0990	Rowing assis à un bras avec rotation (élastique)
+0991	Pull-through à l'élastique
+0992	Relevé de buste avec poussée à l'élastique
+0993	Oiseau à l'élastique
+0994	Curl poignets prise inversée à l'élastique
+0996	Rotation interne de hanche assis à l'élastique
+0997	Développé épaules à l'élastique
+0998	Extension triceps latérale à l'élastique
+0999	Mollet sur une jambe à l'élastique
+1000	Mollet inversé sur une jambe à l'élastique
+1001	Fente bulgare à l'élastique
+1002	Relevé de jambe tendue allongé à l'élastique
+1003	Squat avec rowing à l'élastique
+1004	Squat à l'élastique
+1005	Crunch debout à l'élastique
+1007	Crunch debout avec rotation à l'élastique
+1008	Montée sur banc à l'élastique
+1009	Soulevé de terre jambes raides à l'élastique
+1010	Soulevé de terre jambes tendues à l'élastique
+1011	Rotation assis à l'élastique
+1012	Développé au-dessus de la tête avec rotation (élastique)
+1013	Tirage vertical prise supination à l'élastique
+1014	V-up à l'élastique
+1015	Pallof press vertical à l'élastique
+1016	Curl poignets à l'élastique
+1017	Élévation en Y à l'élastique
+1018	Shrug à l'élastique
+1022	Rowing arrière d'épaules debout à l'élastique
+1023	Soulevé de terre jambes raides dos droit (élastique)
+1167	Étirement dynamique des pectoraux
+1201	Burpee aux haltères
+1253	Mollets à l'âne à la machine
+1254	Développé couché à l'élastique
+1255	Pull-over décliné à la barre
+1256	Développé décliné prise inversée à la barre
+1257	Développé incliné prise inversée à la barre
+1258	Développé couché prise large inversée à la barre
+1259	Étirement des pectoraux mains derrière la tête
+1260	Développé décliné à un bras à la poulie
+1261	Développé décliné à la poulie
+1262	Écarté décliné à un bras à la poulie
+1263	Écarté à un bras à la poulie sur swiss ball
+1264	Écarté incliné à un bras à la poulie sur swiss ball
+1265	Développé incliné à un bras à la poulie
+1266	Développé incliné à un bras à la poulie sur swiss ball
+1267	Développé à un bras à la poulie sur swiss ball
+1268	Développé à la poulie sur swiss ball
+1269	Croisé à la poulie debout bien droit
+1270	Croisé à la poulie pour le haut des pectoraux
+1271	Étirement des pectoraux et de l'avant des épaules
+1272	Étirement des pectoraux avec swiss ball
+1273	Pompe claquée
+1274	Pompe profonde
+1275	Pompe en chute
+1276	Écarté décliné à un bras à l'haltère
+1277	Écarté aux haltères sur swiss ball
+1278	Écarté incliné aux haltères sur swiss ball
+1279	Écarté incliné à un bras à l'haltère
+1280	Écarté incliné à un bras sur swiss ball
+1281	Développé incliné à un bras à l'haltère
+1282	Développé incliné à un bras sur swiss ball
+1283	Développé incliné aux haltères sur swiss ball
+1284	Pull-over allongé à l'haltère sur swiss ball
+1285	Écarté à un bras sur banc à l'haltère
+1286	Écarté pectoral à un bras sur swiss ball
+1287	Développé décliné à un bras à l'haltère
+1288	Écarté à un bras à l'haltère sur swiss ball
+1289	Développé incliné à un bras à l'haltère (pectoraux)
+1290	Développé à un bras à l'haltère sur swiss ball
+1291	Pull-over à un bras sur swiss ball
+1292	Écarté sur une jambe sur swiss ball
+1293	Développé aux haltères sur swiss ball
+1294	Pull-over avec extension de hanche sur swiss ball
+1295	Pull-over à l'haltère sur swiss ball
+1296	Pompe en pike sur swiss ball
+1297	Serrage isométrique des pectoraux
+1298	Développé au sol à un bras (kettlebell)
+1300	Développé décliné à la machine
+1301	Développé serré à la machine
+1302	Passe de poitrine au médecine-ball
+1303	Poussée de poitrine au médecine-ball, appui sur 3 points
+1304	Poussées de poitrine répétées au médecine-ball
+1305	Poussée de poitrine au médecine-ball
+1306	Pompe pliométrique
+1307	Pompe sur bosu
+1308	Développé couché prise large à la Smith machine
+1309	Développé décliné prise large à la Smith machine
+1310	Pompe en chute lestée
+1311	Pompe mains écartées
+1312	Poussée de poitrine au médecine-ball avec course
+1313	Rowing unilatéral à la machine
+1314	Extension lombaire sur swiss ball
+1316	Pull-over bras fléchis à la barre
+1317	Rowing incliné prise inversée sur banc à la barre
+1318	Rowing incliné sur banc à la poulie
+1319	Rowing avec rotation des paumes à la poulie
+1320	Rowing assis croisé à la corde (poulie)
+1321	Rowing assis surélevé à la corde (poulie)
+1322	Rowing incliné sur banc à la corde (poulie)
+1323	Rowing assis à la corde (poulie)
+1324	Rowing haut à la poulie
+1325	Tirage derrière la nuque prise large à la poulie
+1327	Traction supination prise serrée
+1328	Rowing arrière d'épaules allongé aux haltères
+1329	Rowing buste penché avec rotation des paumes aux haltères
+1330	Rowing à un bras sur banc incliné, prise inversée
+1331	Rowing à deux bras sur banc incliné, prise inversée
+1332	Élévations de bras alternées sur swiss ball
+1333	Extension lombaire sur swiss ball bras tendus
+1334	Extension lombaire sur swiss ball mains derrière la tête
+1335	Extension lombaire sur swiss ball genoux décollés
+1336	Extension lombaire sur swiss ball avec rotation
+1338	Câlin au swiss ball (étirement)
+1339	Étirement des dorsaux sur swiss ball
+1341	Étirement du bas du dos sur swiss ball (pyramide)
+1342	Étirement latéral des dorsaux sur swiss ball
+1343	Relevé de jambes sur le ventre sur swiss ball
+1344	Rowing buste penché prise inversée à la barre EZ
+1345	Rowing à deux bras à la kettlebell
+1346	Étirement des dorsaux à genoux
+1347	Tirage vertical large à un bras (machine)
+1348	Rowing vertical prise inversée à la machine
+1349	Rowing T-bar inversé à la machine
+1351	Rowing T-bar prise inversée à la machine
+1352	Enroulement du bas du dos
+1353	Réception et lancer au-dessus de la tête (médecine-ball)
+1354	Slam au médecine-ball
+1355	Étirement d'un bras contre le mur
+1356	Tirage haut latéral à un bras (machine)
+1358	Étirement allongé sur le côté au sol
+1359	Rowing buste penché à la Smith machine
+1360	Rowing à un bras à la Smith machine
+1361	Rowing buste penché prise inversée à la Smith machine
+1362	Sphinx
+1363	Étirement de la colonne
+1364	Bascule du bassin debout
+1365	Étirement du haut du dos
+1366	Chien tête en haut
+1367	Traction arrière prise large
+1368	Cercles de chevilles
+1369	Mollets à l'élastique, deux jambes v2
+1370	Mollets au sol à la barre
+1371	Mollets assis à la barre (variante)
+1372	Mollets debout à la barre (variante)
+1374	Saut de box avec réception sur une jambe
+1375	Mollets debout à la poulie
+1376	Mollet sur une jambe debout à la poulie
+1377	Étirement des mollets mains contre le mur
+1378	Étirement des mollets avec corde
+1379	Mollets assis aux haltères
+1380	Mollet assis sur une jambe, prise marteau
+1381	Mollet assis sur une jambe, paume vers le haut
+1382	Mollets avec swiss ball contre le mur
+1383	Mollets au hack squat
+1384	Mollet sur une jambe au hack squat
+1385	Mollets assis sur la presse à cuisses
+1386	Mollet à l'âne sur une jambe
+1387	Mollet au sol sur une jambe
+1388	Étirement des péroniers
+1389	Étirement du tibial postérieur
+1390	Étirement des mollets assis
+1391	Mollets à la presse à cuisses
+1392	Mollet sur une jambe à la presse à cuisses
+1393	Mollet au sol sur une jambe à la Smith machine
+1394	Mollets inversés à la Smith machine (variante)
+1395	Mollet assis sur une jambe à la Smith machine
+1396	Relevé des orteils à la Smith machine
+1397	Mollets debout
+1398	Étirement des mollets debout
+1399	Dips sur banc au sol
+1401	Muscle-up (barre verticale)
+1403	Étirement latéral du cou (variante)
+1405	Étirement des pectoraux dans le dos
+1407	Étirement des mollets en poussant contre le mur
+1408	Relevé de hanches à l'élastique
+1410	Fente latérale à la barre (variante)
+1411	Curl poignets paumes vers le bas sur banc (barre)
+1412	Curl poignets paumes vers le haut sur banc (barre)
+1413	Curl prise inversée à un bras à la poulie
+1414	Curl pupitre prise inversée à un bras à l'haltère
+1415	Curl poignet prise neutre à un bras assis
+1416	Rotation du bas du corps sur swiss ball, sur le ventre
+1417	Leg curl en diagonale sur une jambe (swiss ball)
+1418	Genoux ramenés à la poitrine
+1419	Étirement en croix de fer
+1420	Squat sauté à genoux
+1421	Pompe modifiée sur les avant-bras
+1422	Bascule du bassin vers le pont
+1423	Reverse hyper sur banc plat
+1424	Étirement des fessiers assis
+1425	Presse à cuisses 45° sur une jambe
+1426	Curl poignets assis à la Smith machine
+1427	Abduction de hanche jambe tendue
+1428	Cercles de poignets
+1429	Traction prise large
+1430	Dips pectoraux (cage de dips et tractions)
+1431	Traction supination debout assistée
+1432	Traction debout assistée
+1433	Squat avant à la Smith machine (prise d'épaulé)
+1434	Squat barre basse à la Smith machine
+1435	Squat barre basse à la barre
+1436	Squat barre haute à la barre
+1437	Curl des doigts aux haltères
+1438	Développé militaire assis à deux bras (kettlebell)
+1439	Shrug sans prise à la machine v2
+1441	Curl poignet prise inversée à un bras sur banc
+1452	Crunch assis à la machine (variante)
+1456	Développé militaire debout prise serrée à la barre
+1457	Développé militaire debout prise large à la barre
+1458	Curl assis à la barre EZ
+1461	Squat complet à la barre (vue de dos)
+1462	Squat complet à la barre (vue de côté)
+1463	Presse à cuisses 45° (vue de côté)
+1464	Presse à cuisses 45° (vue de dos)
+1466	Relevé de hanches avec rotation
+1467	Pompe sur les avant-bras
+1468	Rotation du crabe avec toucher d'orteils
+1471	Chenille (inchworm)
+1472	Saut vers l'avant
+1473	Saut vers l'arrière
+1476	Squat sur une jambe
+1479	Développé incliné à la machine v2
+1489	Sissy squat
+1490	Mollets debout (sur une marche)
+1494	Posture du papillon (yoga)
+1495	Crunch obliques v2
+1496	Coups de masse (sledgehammer)
+1511	Étirement des ischios
+1512	Étirement des quadriceps à quatre pattes
+1545	Squat Zercher complet à la barre
+1548	Étirement jambe tendue sur chaise
+1559	Étirement des fléchisseurs de hanche sur swiss ball
+1560	Étirement des ischios assis sur swiss ball
+1564	Étirement des fléchisseurs de hanche et des quadriceps
+1576	Étirement des ischios jambe levée
+1582	Posture du gros orteil allongé avec sangle
+1585	Étirement du coureur
+1587	Enchaînement grand écart assis (yoga)
+1599	Étirement des ischios et des mollets debout avec sangle
+1604	Meilleur étirement du monde
+1614	Curl pupitre à la machine v2
+1615	Curl pupitre prise marteau à la machine
+1616	Curl pupitre prise inversée à la machine
+1617	Développé décliné à un bras prise marteau
+1618	Développé incliné prise marteau sur swiss ball
+1619	Développé incliné à un bras prise marteau
+1620	Développé incliné à un bras prise marteau sur swiss ball
+1621	Développé à un bras prise marteau sur swiss ball
+1622	Développé à un bras prise inversée à l'haltère
+1623	Développé incliné paumes face à face aux haltères (variante)
+1624	Développé couché prise inversée aux haltères
+1625	Développé décliné prise serrée à la Smith machine
+1626	Développé décliné prise serrée inversée à la Smith machine
+1627	Curl pupitre prise serrée à la barre EZ
+1628	Curl araignée à la barre EZ (variante)
+1629	Curl biceps prise large debout à la barre
+1630	Curl prise serrée à la poulie
+1631	Curl concentré à la poulie
+1632	Curl traîné à la poulie
+1633	Curl pupitre à un bras à la poulie
+1634	Curl biceps allongé à la poulie
+1635	Curl pupitre prise inversée à un bras à la poulie
+1636	Curl au-dessus de la tête à la poulie
+1637	Curl au-dessus de la tête à la poulie sur swiss ball
+1638	Curl biceps à la poulie haute
+1639	Curl marteau pupitre à la corde (poulie)
+1640	Curl marteau pupitre à un bras à la corde (poulie)
+1641	Curl assis à la poulie
+1642	Curl concentré à un bras assis à la poulie
+1643	Curl au-dessus de la tête assis à la poulie
+1644	Curl accroupi à la poulie
+1645	Curl à deux bras sur banc incliné à la poulie
+1646	Curl marteau pupitre alterné aux haltères
+1647	Curl pupitre alterné aux haltères
+1648	Curl marteau alterné assis aux haltères
+1649	Curl biceps alterné jambe levée sur swiss ball
+1650	Curl biceps alterné assis sur swiss ball
+1651	Curl biceps en fente avec geste de bowling
+1652	Curl biceps sur swiss ball jambe levée
+1653	Curl biceps en équilibre sur une jambe
+1654	Curl biceps prise inversée aux haltères (variante)
+1655	Curl biceps avec squat aux haltères
+1656	Curl biceps en V assis sur bosu
+1657	Curl marteau croisé aux haltères v2
+1658	Fente avec curl biceps aux haltères
+1659	Curl marteau sur swiss ball
+1660	Curl biceps à genoux sur swiss ball
+1661	Curl biceps allongé sur le dos aux haltères
+1662	Curl large allongé aux haltères
+1663	Curl marteau pupitre à un bras à l'haltère
+1664	Curl haut aux haltères
+1665	Curl à un bras sur le ventre à l'haltère
+1666	Curl marteau à un bras sur le ventre
+1667	Curl araignée inversé à un bras à l'haltère
+1668	Curl biceps à un bras assis sur swiss ball
+1669	Curl marteau à un bras assis
+1670	Curl à un bras debout à l'haltère
+1671	Curl marteau à un bras debout
+1672	Curl Zottman pupitre à un bras
+1673	Curl pupitre sur swiss ball aux haltères
+1674	Curl marteau incliné sur le ventre aux haltères
+1675	Curl araignée inversé aux haltères
+1676	Curl marteau alterné assis sur swiss ball
+1677	Curl biceps assis aux haltères
+1678	Curl marteau assis aux haltères
+1679	Curl biceps à un bras assis sur swiss ball, jambe levée
+1680	Curl à un bras debout sur banc incliné (variante)
+1682	Curl concentré assis prise serrée à la barre EZ
+1683	Curl biceps à la Smith machine
+1684	Montée sur banc en équilibre avec curl biceps
+1686	Squat avec bras tendus vers le haut et rotation
+1687	Pas arrière avec bras tendus vers le haut
+1688	Fente avec rotation
+1689	Pousser-tirer au poids du corps
+1700	Push press aux haltères
+1701	Pompe prise serrée sur médecine-ball
+1705	Squat sur bosu
+1707	Rotation sur le ventre sur swiss ball
+1708	Étirement des mollets allongé, avec aide
+1709	Étirement des fessiers allongé, avec aide
+1710	Étirement des fessiers et du piriforme allongé, avec aide
+1712	Étirement des adducteurs sur le côté, avec aide
+1713	Étirement des quadriceps sur le ventre, avec aide
+1714	Étirement du droit fémoral sur le ventre, avec aide
+1716	Étirement du grand pectoral assis avec swiss ball, avec aide
+1717	Rowing en squat à la corde (poulie)
+1718	Extension triceps derrière la nuque assis prise serrée (barre)
+1719	Développé incliné prise serrée à la barre
+1720	Extension triceps derrière la tête allongé (barre)
+1721	Barre au front prise inversée
+1722	Extension triceps au-dessus de la tête à la poulie haute
+1723	Extension triceps à un bras à la poulie haute
+1724	Extension triceps au-dessus de la tête à la corde (poulie haute)
+1725	Extension triceps inclinée à la corde (poulie)
+1726	Extension triceps allongé au sol à la corde (poulie)
+1727	Extension triceps au-dessus de la tête à un bras, prise inversée (poulie)
+1728	Kickback triceps à deux bras à la poulie
+1729	Extension triceps alternée allongé aux haltères
+1730	Kickback alterné assis buste penché aux haltères
+1731	Développé prise serrée aux haltères (variante)
+1732	Fente avant avec extension triceps aux haltères
+1733	Extension triceps inclinée à deux bras aux haltères
+1734	Kickback aux haltères sur swiss ball
+1735	Extension triceps allongé à un bras
+1736	Développé français à un bras sur swiss ball
+1737	Extension triceps assis buste penché aux haltères
+1738	Extension triceps au-dessus de la tête à un bras assis, prise inversée
+1739	Kickback triceps alterné debout aux haltères
+1740	Extension triceps à un bras debout buste penché
+1741	Extension triceps à deux bras debout buste penché
+1742	Kickback triceps en équilibre sur une jambe
+1743	Développé couché avec rotation aux haltères
+1744	Dips sur swiss ball
+1745	Étirement des triceps assis sur swiss ball
+1746	Extension triceps sur le dos sur swiss ball
+1747	Développé français sur swiss ball à la barre EZ
+1748	Extension triceps derrière la tête prise serrée allongé (barre EZ)
+1749	Développé français debout à la barre EZ
+1750	Lancer de poitrine allongé au médecine-ball
+1751	Développé sur goupilles à la barre (pin press)
+1752	Extension triceps inclinée à la Smith machine
+1753	Dips entre trois bancs
+1754	Dips entre trois bancs lestés
+1755	Dips triceps lestés
+1756	Soulevé de terre sur une jambe à la barre
+1757	Soulevé de terre sur une jambe aux haltères
+1758	Relevé de buste assisté
+1759	Squat pistol sur une jambe
+1761	Relevé de genoux obliques suspendu
+1763	Traction prise épaules
+1764	Relevé de jambes et de bassin suspendu
+1765	Tirage menton aux haltères (vue de dos)
+1766	Leg curl inversé auto-assisté (variante)
+1767	Dips triceps lestés aux barres hautes
+1769	Curl biceps allongé sur le côté au poids du corps
+1770	Curl concentré avec la jambe
+1771	Extension triceps à genoux au poids du corps
+1772	Relevé des coudes, pompe inversée
+1773	Rowing à un bras avec serviette
+1774	Abduction de hanche en gainage latéral
+1775	Adduction de hanche en gainage latéral
+2136	Développé cubain aux haltères v2
+2138	Vélo d'appartement (course) v3
+2139	Ergomètre à bras
+2142	Ski erg
+2143	Tour du monde debout à l'haltère
+2144	Développé pectoral assis à la poulie
+2186	Extension triceps déclinée à la barre EZ
+2187	Développé couché prise serrée inversée à la barre
+2188	Extension triceps assis à l'haltère
+2189	Extension triceps assis aux haltères
+2202	Étirement des hanches au rouleau
+2203	Mobilité des épaules assis au rouleau
+2204	Scie au rouleau (gainage)
+2205	Étirement hanche et dorsaux au rouleau
+2206	Crunch inversé au rouleau
+2207	Étirement latéral des dorsaux au rouleau
+2208	Étirement du dos au rouleau
+2209	Mobilité des épaules assis sur une jambe au rouleau
+2271	Crochet du gauche (boxe)
+2285	Pull-over à la machine
+2286	Extension de hanche à la machine v2
+2287	Presse à cuisses alternée à la machine
+2288	Pince à mains à la machine
+2289	Mollets à la presse (machine)
+2292	Élévation arrière d'épaules aux haltères
+2293	Curl Zottman pupitre debout
+2294	Curl Zottman pupitre aux haltères
+2297	Crunch sur swiss ball (amplitude complète, mains derrière la tête)
+2298	Rowing inversé sur banc
+2300	Rowing inversé genoux fléchis
+2312	Coude au genou allongé
+2315	Mollets rotatifs à la machine
+2317	Élévation latérale bras fléchis assis aux haltères
+2318	Développé épaules à la machine v3
+2321	Curl biceps intérieur debout aux haltères v2
+2327	Rowing prise inversée aux haltères
+2328	Pompe serrée sur swiss ball
+2329	Torsion de la colonne
+2330	Tirage vertical amplitude complète à la poulie
+2331	Air bike
+2333	Balancier suspendu jambes tendues
+2334	Presse à mollets allongé
+2335	Presse à mollets assis à la machine
+2355	Balancier suspendu genoux fléchis
+2363	Dips pectoraux prise large aux barres hautes
+2364	Dips pectoraux prise large assistés (à genoux)
+2368	Fentes statiques
+2371	Rotation russe lestée v2
+2397	Développé Scott aux haltères
+2398	Pompe prise serrée (sur les genoux)
+2399	Rotation assis à la poulie
+2400	Leg curl inversé (machine à tractions)
+2401	Curl biceps aux haltères (avec arm blaster)
+2402	Curl marteau aux haltères (avec arm blaster)
+2403	Curl biceps alterné aux haltères (avec arm blaster)
+2404	Curl biceps à la barre EZ (avec arm blaster)
+2405	Extension triceps poignée en V (avec arm blaster)
+2406	Extension triceps prise inversée, barre EZ (avec arm blaster)
+2407	Curl biceps à la barre (avec arm blaster)
+2414	Curl concentré debout à la barre
+2429	Crunch grenouille
+2432	Développé couché prise serrée à la barre EZ
+2459	Retournement de pneu
+2462	Dips pectoraux sur barre droite
+2464	Rowing kayak Thibaudeau à la poulie
+2466	Pont et mountain climber croisé
+2470	Élévation arrière allongé au sol aux haltères
+2567	Étirement du piriforme assis
+2571	Étirement de la grenouille en balancier
+2611	Presse horizontale sur une jambe (machine)
+2616	Tirage vertical poignée en V (poulie)
+2705	Pronation allongé au sol à l'haltère
+2706	Supination allongé au sol à l'haltère
+2736	Tirage vertical prise inversée à la machine (variante)
+2741	Curl biceps prise large debout à la barre EZ
+2796	Montée sur banc et fente aux haltères
+2798	Squat sauté puis fente arrière à la barre
+2799	Relevé de jambes alterné assis avec barre
+2800	Relevé de jambes alterné assis avec barre (variante)
+2801	Relevé de jambes avec rotation
+2802	Relevé de jambes avec rotation (variante)
+2803	Squat avec appui aux haltères
+2805	Soulevé de terre sur une jambe avec appui sur step
+2808	Pull-through sumo à l'haltère
+2810	Fente statique à la barre v2
+2812	Montée sur banc en fente aux haltères
+2987	Traction supination lestée prise serrée (cage de dips)
+3006	Abduction de hanche assis à l'élastique
+3007	Leg extension à l'élastique
+3010	Pull-over bras fléchis allongé à la barre EZ
+3011	Pompe scapulaire inclinée
+3012	Dips scapulaires
+3016	Curl-up (petit enroulement)
+3017	Rowing Pendlay à la barre
+3019	Tractions sur banc
+3021	Pompe scapulaire
+3116	Tirage vertical supination à l'élastique fixé
+3117	Tirage vertical prise serrée à l'élastique fixé
+3119	Squat profond
+3122	Développé épaules assis à l'élastique
+3123	Curl biceps assis à l'élastique
+3124	Développé pectoral assis à l'élastique
+3132	Squat profond avec appui
+3142	Squat sumo à la Smith machine
+3144	Rowing assis dos droit à l'élastique
+3145	Pompe plus (scapulaire)
+3147	Bascule du bassin
+3156	Rowing debout prise serrée à un bras au poids du corps
+3158	Rowing debout prise serrée au poids du corps
+3161	Rowing debout à un bras (avec serviette)
+3162	Rowing debout à un bras au poids du corps
+3165	Rowing debout (avec serviette)
+3166	Rowing debout au poids du corps
+3167	Rowing accroupi (avec serviette)
+3168	Rowing accroupi au poids du corps
+3193	Glute-ham raise
+3194	Squat Frankenstein
+3195	Leg curl allongé deux jambes puis une (machine)
+3200	Rowing buste penché poignée en V (machine)
+3201	Quart de relevé de buste
+3202	Demi-relevé de buste
+3203	Demi-relevé de buste mains derrière la tête
+3204	Relevé de buste complet bras tendus
+3211	Pompe sur les genoux
+3212	Toucher d'orteils
+3213	Toucher d'orteils alterné
+3214	Toucher d'orteils circulaire bras écartés
+3215	Toucher d'orteils circulaire mains jointes inversées
+3216	Pompe avec toucher de poitrine
+3217	Pompe hindoue modifiée
+3218	Toucher d'orteils circulaire mains jointes
+3219	Sauts ciseaux
+3220	Sauts écartés
+3221	Demi-flexions de genoux
+3222	Demi-squat sauté
+3223	Saut en étoile
+3224	Saut en écart
+3231	Toucher des deux orteils
+3234	Écarté haut aux haltères
+3235	Leg curl inversé assisté à la poulie
+3236	Hip thrust à genoux à l'élastique
+3237	Élévation latérale au landmine
+3239	Gainage à genoux avec toucher d'épaule
+3240	Mollets avec swiss ball contre le mur (balle entre les genoux)
+3241	Mollets avec swiss ball contre le mur (balle entre les chevilles)
+3281	Squat complet à la Smith machine
+3286	Muscle-up lesté
+3287	Dips sur les coudes
+3288	Dips coréens
+3289	Dips impossibles
+3290	Traction à une main lestée
+3291	Presse Stalder
+3292	Ascenseur (gymnastique)
+3293	Traction archer
+3294	Pompe archer
+3295	Répétitions de front lever
+3296	Front lever
+3297	Back lever
+3298	Planche straddle
+3299	Planche complète
+3300	Planche penchée
+3301	Planche grenouille
+3302	Équilibre sur les mains
+3303	Drapeau (human flag)
+3304	Skin the cat
+3305	Thruster à la barre
+3312	Muscle-up lesté (à la barre)
+3313	Dips lestés sur barre droite
+3314	Maltese straddle
+3315	Maltese complet
+3318	Swing 360
+3327	Pompe en planche complète
+3360	Marche de l'ours
+3361	Sauts du patineur
+3418	Traction en L
+3419	L-sit au sol
+3420	V-sit au sol
+3433	Battements du nageur v2
+3470	Fente avant
+3523	Pont fessier deux jambes sur banc
+3533	Quadriceps
+3541	Élévation en Y sur banc incliné aux haltères
+3542	Élévation en T sur banc incliné aux haltères
+3543	Squat sauté en contrebas
+3544	Gainage latéral incliné
+3545	Développé incliné alterné aux haltères
+3546	Développé épaules alterné assis aux haltères
+3547	Curl biceps puis développé épaules assis
+3548	Marche avec haltère au-dessus de la tête, un bras
+3552	Pieds rapides v2
+3560	Curl marteau puis développé alterné debout
+3561	Pont fessier en marche
+3562	Pont fessier à la barre, deux jambes sur banc
+3582	Fente sautée
+3635	Fente avant controlatérale aux haltères
+3636	Montées de genoux contre le mur
+3637	Course avec roue
+3638	Pompe puis course
+3639	Rotation allongé genoux fléchis
+3640	Crunch avec toucher de genoux
+3641	Pas à genoux lesté avec swing
+3642	Fente étirée lestée
+3643	Squat cosaque lesté
+3644	Fente lestée avec swing
+3645	Pont sur une jambe, jambe tendue
+3655	Fente marchée montée de genou
+3656	Course à petites foulées
+3662	Pompe de la pike au cobra
+3663	Planche inversée avec levée de jambe
+3664	Gainage latéral avec oiseau à l'haltère
+3665	Planche power point
+3667	Adduction de hanche allongé sur le côté
+3669	Archer debout
+3670	Relevé de buste décliné lesté
+3671	Pas de ski
+3672	Pas avant-arrière
+3679	Relevé de buste bras croisés sur la poitrine
+3697	Rowing arrière d'épaules à genoux à la corde (poulie)
+3698	Chenille (inchworm) v2
+3699	Toucher d'épaules
+3758	Développé pectoral debout à la machine
+3759	Good morning assis à la machine
+3760	Crunch assis à la machine v2
+3769	Squat révérence
+3785	Pompe inclinée (sur une box)
+3888	Arraché à un bras à l'haltère
+5201	Curl biceps du serveur à l'haltère

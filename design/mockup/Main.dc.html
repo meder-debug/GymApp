@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Setup — your goal</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Barlow:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0F1113}
+a{color:#C8F03C}a:hover{color:#E1FF7A}
+button,input{font-family:inherit}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #0F1113; color: #F2F3F1; font-family: 'Barlow', sans-serif; display: flex; flex-direction: column; padding: 16px 20px 20px">
+  <div style="display: flex; align-items: center; gap: 12px; height: 44px">
+    <button type="button" aria-label="Back" style="width: 44px; height: 44px; border-radius: 12px; border: none; background: #181B1F; color: #F2F3F1; display: flex; align-items: center; justify-content: center; cursor: pointer">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"></path></svg>
+    </button>
+    <div style="flex: 1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px">
+      <div style="height: 4px; border-radius: 2px; background: {{accent}}"></div>
+      <div style="height: 4px; border-radius: 2px; background: {{accent}}"></div>
+      <div style="height: 4px; border-radius: 2px; background: #2C3136"></div>
+      <div style="height: 4px; border-radius: 2px; background: #2C3136"></div>
+    </div>
+    <div style="font-size: 13px; color: #9BA3AB; font-weight: 500; min-width: 40px; text-align: right">2 of 4</div>
+  </div>
+
+  <h1 style="margin: 18px 0 6px; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 32px; line-height: 1.08">What do you want to achieve?</h1>
+  <p style="margin: 0; font-size: 15px; line-height: 1.4; color: #9BA3AB">Your exercises, reps and rest times are built from this. You can change it any time.</p>
+
+  <fieldset style="border: none; margin: 18px 0 0; padding: 0; min-width: 0">
+    <legend style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Goal</legend>
+    <div style="display: flex; flex-direction: column; gap: 8px">
+      <sc-for list="{{goals}}" as="g" hint-placeholder-count="4">
+        <button type="button" onClick="{{g.pick}}" aria-pressed="{{g.sel}}" style="display: flex; align-items: center; gap: 14px; width: 100%; min-height: 58px; padding: 10px 14px; box-sizing: border-box; border-radius: 14px; border: 2px solid {{g.border}}; background: #181B1F; color: #F2F3F1; text-align: left; cursor: pointer">
+          <span style="flex: 1; display: flex; flex-direction: column; gap: 2px">
+            <span style="font-size: 16px; font-weight: 600">{{g.label}}</span>
+            <span style="font-size: 13px; color: #9BA3AB">{{g.hint}}</span>
+          </span>
+          <span style="width: 22px; height: 22px; flex-shrink: 0; box-sizing: border-box; border-radius: 50%; border: 2px solid {{g.ring}}; background: {{g.fill}}; display: flex; align-items: center; justify-content: center; color: #12150A">
+            <sc-if value="{{g.sel}}" hint-placeholder-val="{{ false }}">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>
+            </sc-if>
+          </span>
+        </button>
+      </sc-for>
+    </div>
+  </fieldset>
+
+  <div style="margin-top: 22px">
+    <div style="font-size: 15px; font-weight: 600; margin-bottom: 10px">Days per week</div>
+    <div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px">
+      <sc-for list="{{days}}" as="d" hint-placeholder-count="5">
+        <button type="button" onClick="{{d.pick}}" aria-pressed="{{d.sel}}" aria-label="{{d.aria}}" style="height: 48px; border-radius: 12px; border: none; background: {{d.bg}}; color: {{d.fg}}; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 22px; cursor: pointer">{{d.n}}</button>
+      </sc-for>
+    </div>
+    <div style="margin-top: 8px; font-size: 13px; color: #9BA3AB">{{splitText}}</div>
+  </div>
+
+  <div style="margin-top: 20px">
+    <div style="font-size: 15px; font-weight: 600; margin-bottom: 10px">Experience</div>
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+      <sc-for list="{{levels}}" as="l" hint-placeholder-count="3">
+        <button type="button" onClick="{{l.pick}}" aria-pressed="{{l.sel}}" style="height: 44px; border-radius: 12px; border: none; background: {{l.bg}}; color: {{l.fg}}; font-size: 15px; font-weight: 600; cursor: pointer">{{l.label}}</button>
+      </sc-for>
+    </div>
+    <div style="margin-top: 8px; font-size: 13px; color: #9BA3AB">{{levelText}}</div>
+  </div>
+
+  <div style="flex: 1"></div>
+  <a href="Plan.dc.html" style="height: 56px; border-radius: 16px; background: {{accent}}; color: #12150A; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 17px; text-decoration: none">Continue</a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#C8F03C","options":["#C8F03C","#FF7A3D","#3DD9EB","#B69CFF"]},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const accent = this.props.accent ?? '#C8F03C';
+    const s = this.state || {};
+    const goal = s.goal ?? 'both';
+    const days = s.days ?? 4;
+    const level = s.level ?? 'new';
+
+    const goalList = [
+      { id: 'fat', label: 'Lose fat', hint: 'Keep your muscle while the scale goes down' },
+      { id: 'muscle', label: 'Build muscle', hint: 'Grow size and shape' },
+      { id: 'strength', label: 'Get stronger', hint: 'Lift heavier on the big moves' },
+      { id: 'both', label: 'Lose fat and build muscle', hint: 'Works best in your first year of training' }
+    ];
+    const goals = goalList.map((g) => {
+      const sel = g.id === goal;
+      return {
+        ...g,
+        sel,
+        border: sel ? accent : '#2C3136',
+        ring: sel ? accent : '#5A6168',
+        fill: sel ? accent : 'transparent',
+        pick: () => this.setState({ goal: g.id })
+      };
+    });
+
+    const dayList = [2, 3, 4, 5, 6].map((n) => {
+      const sel = n === days;
+      return {
+        n,
+        sel,
+        aria: n + ' days a week',
+        bg: sel ? accent : '#181B1F',
+        fg: sel ? '#12150A' : '#F2F3F1',
+        pick: () => this.setState({ days: n })
+      };
+    });
+    const splits = {
+      2: 'Full body, twice a week',
+      3: 'Full body, three times a week',
+      4: 'Upper body / lower body, each twice a week',
+      5: 'Push / pull / legs, then upper / lower',
+      6: 'Push / pull / legs, twice a week'
+    };
+
+    const levelList = [
+      { id: 'new', label: 'New', text: 'New: less than 6 months of regular training' },
+      { id: 'some', label: 'Some', text: 'Some: 6 months to 2 years' },
+      { id: 'exp', label: 'Experienced', text: 'Experienced: more than 2 years' }
+    ];
+    const levels = levelList.map((l) => {
+      const sel = l.id === level;
+      return {
+        ...l,
+        sel,
+        bg: sel ? accent : '#181B1F',
+        fg: sel ? '#12150A' : '#F2F3F1',
+        pick: () => this.setState({ level: l.id })
+      };
+    });
+    const levelText = levelList.find((l) => l.id === level).text;
+
+    return { accent, goals, days: dayList, splitText: splits[days], levels, levelText };
+  }
+}
+</script>
+</body>
+</html>

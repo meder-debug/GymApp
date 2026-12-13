@@ -1,0 +1,698 @@
+[
+  {
+    "id": "lat-pulldown",
+    "region": "upper",
+    "photo": "0150",
+    "name": {
+      "en": "Lat pulldown",
+      "fr": "Tirage vertical (lat pulldown)"
+    },
+    "find": {
+      "en": "A tall frame with a long bar hanging from a cable, a seat, and pads that hold your knees down. The bar unclips: other handles hang next to it (see below).",
+      "fr": "Un grand cadre avec une longue barre suspendue à un câble, un siège et des boudins qui bloquent tes genoux. La barre se décroche : d'autres poignées sont rangées à côté (voir plus bas)."
+    },
+    "match": {
+      "equipment": [
+        "cable",
+        "leverage machine"
+      ],
+      "name": "pulldown"
+    },
+    "exclude": [
+      "0238",
+      "0237",
+      "0199",
+      "0232",
+      "0153",
+      "1638",
+      "0172",
+      "0205",
+      "1325"
+    ]
+  },
+  {
+    "id": "seated-cable-row",
+    "region": "upper",
+    "photo": "0861",
+    "name": {
+      "en": "Seated cable row",
+      "fr": "Tirage horizontal à la poulie"
+    },
+    "find": {
+      "en": "A long low bench with a footrest at the end and a cable that comes out near your feet, with a V-shaped handle.",
+      "fr": "Un long banc bas avec un repose-pieds au bout et un câble qui sort au niveau des pieds, avec une poignée en V."
+    },
+    "match": {
+      "equipment": [
+        "cable"
+      ],
+      "name": "seated.*row|low seated row|rope seated row|rope crossover seated row|rope elevated seated row|floor seated"
+    }
+  },
+  {
+    "id": "chest-press",
+    "region": "upper",
+    "photo": "0577",
+    "name": {
+      "en": "Chest press machine",
+      "fr": "Machine de développé couché (chest press)"
+    },
+    "find": {
+      "en": "You sit upright with your back on a pad and push two handles forward from chest height. A weight stack sits behind the seat. Set the seat so the handles line up with the middle of your chest.",
+      "fr": "Tu es assis bien droit, le dos contre un dossier, et tu pousses deux poignées vers l'avant à hauteur de poitrine. La pile de poids est derrière le siège. Règle le siège pour que les poignées soient au niveau du milieu de ta poitrine."
+    },
+    "match": {
+      "equipment": [
+        "leverage machine"
+      ],
+      "name": "chest press"
+    },
+    "ids": [
+      "1301"
+    ],
+    "exclude": [
+      "1299",
+      "1300",
+      "1479"
+    ]
+  },
+  {
+    "id": "adjustable-chest-press",
+    "region": "upper",
+    "photo": "1299",
+    "name": {
+      "en": "Incline / adjustable chest press",
+      "fr": "Presse pectoraux inclinée / réglable"
+    },
+    "find": {
+      "en": "Two lever arms you load with plates, over a bench or a reclined seat. On the adjustable kind the back pad tilts: flat for a bench press, raised for an incline press (upper chest). Leg rollers at the front hold you in for the decline position. The animation shows a fixed incline machine: the movement is the same.",
+      "fr": "Deux bras à leviers que tu charges avec des disques, au-dessus d'un banc ou d'un siège incliné. Sur la version réglable, le dossier s'incline : à plat pour un développé couché, relevé pour un développé incliné (haut des pectoraux). Les boudins à l'avant te maintiennent en position déclinée. L'animation montre une machine inclinée fixe : le mouvement est le même."
+    },
+    "ids": [
+      "1299",
+      "1479",
+      "1300"
+    ]
+  },
+  {
+    "id": "pec-deck",
+    "region": "upper",
+    "photo": "0596",
+    "name": {
+      "en": "Pec deck / butterfly",
+      "fr": "Pec deck / butterfly"
+    },
+    "find": {
+      "en": "A seat with two big arms at your sides that you bring together in front of your chest. With handles to hold it is often called a pec deck, with pads for your forearms a butterfly: both work the chest the same way. Sitting the other way round, it works the back of the shoulders.",
+      "fr": "Un siège avec deux grands bras sur les côtés que tu ramènes devant ta poitrine. Avec des poignées, on l'appelle souvent pec deck ; avec des appuis pour les avant-bras, butterfly : les deux travaillent les pectoraux de la même façon. Assis dans l'autre sens, il travaille l'arrière des épaules."
+    },
+    "ids": [
+      "0596",
+      "0602",
+      "0601"
+    ]
+  },
+  {
+    "id": "shoulder-press",
+    "region": "upper",
+    "photo": "0587",
+    "name": {
+      "en": "Shoulder press machine",
+      "fr": "Machine de développé épaules"
+    },
+    "find": {
+      "en": "A seat with a tall back pad and two handles at shoulder height that you push straight up.",
+      "fr": "Un siège avec un haut dossier et deux poignées à hauteur d'épaules que tu pousses vers le haut."
+    },
+    "ids": [
+      "0587",
+      "0869",
+      "2318"
+    ]
+  },
+  {
+    "id": "lateral-raise-machine",
+    "region": "upper",
+    "photo": "0584",
+    "name": {
+      "en": "Lateral raise machine (shoulder trainer)",
+      "fr": "Machine à élévations latérales (shoulder trainer)"
+    },
+    "find": {
+      "en": "A seat facing a weight stack, with two padded arms that rest against the outside of your elbows. Some gyms label it \"shoulder trainer\" or \"delts\".",
+      "fr": "Un siège face à une pile de poids, avec deux bras rembourrés qui viennent contre l'extérieur de tes coudes. Certaines salles l'appellent « shoulder trainer » ou « deltoïdes »."
+    },
+    "ids": [
+      "0584"
+    ]
+  },
+  {
+    "id": "row-machine",
+    "region": "upper",
+    "photo": "1350",
+    "name": {
+      "en": "Seated row machine",
+      "fr": "Machine à rowing assis"
+    },
+    "find": {
+      "en": "A seat with a chest pad in front of you and handles you pull back towards your ribs.",
+      "fr": "Un siège avec un appui pour la poitrine devant toi et des poignées que tu tires vers tes côtes."
+    },
+    "ids": [
+      "1350",
+      "0588",
+      "0571",
+      "0581",
+      "1356",
+      "1313",
+      "1348",
+      "3200"
+    ]
+  },
+  {
+    "id": "t-bar-row",
+    "region": "upper",
+    "photo": "0606",
+    "name": {
+      "en": "T-bar row",
+      "fr": "Rowing T-bar"
+    },
+    "find": {
+      "en": "A bar fixed to the floor at one end, with plates loaded at the other and handles near the plates. Some have a chest pad.",
+      "fr": "Une barre fixée au sol d'un côté, chargée de disques de l'autre, avec des poignées près des disques. Certaines ont un appui pour la poitrine."
+    },
+    "ids": [
+      "0606",
+      "1351",
+      "1349"
+    ]
+  },
+  {
+    "id": "assisted-pullup",
+    "region": "upper",
+    "photo": "0017",
+    "name": {
+      "en": "Assisted chin-up / dip machine",
+      "fr": "Machine de tractions et dips assistés"
+    },
+    "find": {
+      "en": "A tall machine with pull-up handles at the top, dip handles in the middle and a knee pad that pushes you up. More weight on the stack means more help.",
+      "fr": "Une grande machine avec des poignées de traction en haut, des poignées de dips au milieu et un appui pour les genoux qui te pousse. Plus de poids = plus d'aide."
+    },
+    "ids": [
+      "0017",
+      "0015",
+      "1431",
+      "1432",
+      "0572",
+      "0009",
+      "0019",
+      "2364"
+    ]
+  },
+  {
+    "id": "pull-up-station",
+    "region": "upper",
+    "photo": "2963",
+    "name": {
+      "en": "Pull-up and dip tower",
+      "fr": "Tour à tractions et dips"
+    },
+    "find": {
+      "en": "A tall frame with a pull-up bar on top and two parallel handles with arm pads at elbow height. No weights on it.",
+      "fr": "Un grand cadre avec une barre de traction en haut et deux poignées parallèles avec des appuis pour les avant-bras. Sans poids."
+    },
+    "ids": [
+      "2963",
+      "0472",
+      "0475",
+      "1764",
+      "0474",
+      "0826",
+      "0652",
+      "1326",
+      "0651",
+      "1429",
+      "0814",
+      "0251",
+      "2363"
+    ]
+  },
+  {
+    "id": "biceps-machine",
+    "region": "upper",
+    "photo": "0592",
+    "name": {
+      "en": "Arm curl machine (biceps)",
+      "fr": "Machine arm curl (biceps)"
+    },
+    "find": {
+      "en": "A seat with a slanted pad in front where you rest the back of your arms, and a handle you curl up. Often labelled \"arm curl\".",
+      "fr": "Un siège avec un pupitre incliné devant toi pour poser l'arrière des bras, et une poignée que tu ramènes vers toi. Souvent marquée « arm curl »."
+    },
+    "ids": [
+      "0592",
+      "0575",
+      "1614",
+      "1615",
+      "1616"
+    ]
+  },
+  {
+    "id": "triceps-machine",
+    "region": "upper",
+    "photo": "1451",
+    "name": {
+      "en": "Triceps dip machine",
+      "fr": "Machine à triceps (dips assis)"
+    },
+    "find": {
+      "en": "A seat with two handles at your sides that you push straight down.",
+      "fr": "Un siège avec deux poignées sur les côtés que tu pousses vers le bas."
+    },
+    "ids": [
+      "1451",
+      "0591"
+    ]
+  },
+  {
+    "id": "arm-extension",
+    "region": "upper",
+    "photo": "0607",
+    "name": {
+      "en": "Arm extension machine (triceps)",
+      "fr": "Machine arm extension (triceps)"
+    },
+    "find": {
+      "en": "Looks like the arm curl machine: a seat and a slanted pad for the back of your arms. Here the handles start near your face and you straighten your arms. Often labelled \"arm extension\" or \"triceps extension\".",
+      "fr": "Ressemble à la machine arm curl : un siège et un pupitre incliné pour l'arrière des bras. Ici, les poignées partent près du visage et tu tends les bras. Souvent marquée « arm extension » ou « triceps extension »."
+    },
+    "ids": [
+      "0607"
+    ]
+  },
+  {
+    "id": "leg-press",
+    "region": "lower",
+    "photo": "0739",
+    "name": {
+      "en": "Leg press",
+      "fr": "Presse à cuisses"
+    },
+    "find": {
+      "en": "You lie back in a reclined seat and push a big flat platform away with your feet. Weight plates hang on the sides.",
+      "fr": "Tu es allongé dans un siège incliné et tu pousses une grande plateforme avec les pieds. Les disques sont sur les côtés."
+    },
+    "match": {
+      "equipment": [
+        "sled machine",
+        "leverage machine"
+      ],
+      "name": "leg press|leg wide press|one leg press|calf press on leg press|45° calf press"
+    },
+    "ids": [
+      "1425"
+    ]
+  },
+  {
+    "id": "hack-squat",
+    "region": "lower",
+    "photo": "0743",
+    "name": {
+      "en": "Hack squat machine",
+      "fr": "Machine à hack squat"
+    },
+    "find": {
+      "en": "A slanted sled with shoulder pads: you stand on the platform with your back against the pad and squat down.",
+      "fr": "Un chariot incliné avec des appuis pour les épaules : debout sur la plateforme, le dos contre le dossier, tu descends en squat."
+    },
+    "ids": [
+      "0743",
+      "0741",
+      "0744",
+      "1383",
+      "1384"
+    ]
+  },
+  {
+    "id": "leg-extension",
+    "region": "lower",
+    "photo": "0585",
+    "name": {
+      "en": "Leg extension",
+      "fr": "Leg extension (machine à quadriceps)"
+    },
+    "find": {
+      "en": "A seat with a padded roller in front of your shins. You straighten your legs to lift it.",
+      "fr": "Un siège avec un boudin devant tes tibias. Tu tends les jambes pour le soulever."
+    },
+    "ids": [
+      "0585"
+    ]
+  },
+  {
+    "id": "lying-leg-curl",
+    "region": "lower",
+    "photo": "0586",
+    "name": {
+      "en": "Lying leg curl",
+      "fr": "Leg curl allongé"
+    },
+    "find": {
+      "en": "A bench you lie on face down, with a padded roller behind your ankles that you curl towards your bottom.",
+      "fr": "Un banc sur lequel tu t'allonges sur le ventre, avec un boudin derrière les chevilles que tu ramènes vers les fesses."
+    },
+    "ids": [
+      "0586",
+      "3195",
+      "0582"
+    ]
+  },
+  {
+    "id": "seated-leg-curl",
+    "region": "lower",
+    "photo": "0599",
+    "name": {
+      "en": "Seated leg curl",
+      "fr": "Leg curl assis"
+    },
+    "find": {
+      "en": "A seat with your legs straight out on top of a roller, and a pad that holds your thighs down. You bend your knees to push the roller down.",
+      "fr": "Un siège, jambes tendues posées sur un boudin, avec un appui qui bloque tes cuisses. Tu plies les genoux pour pousser le boudin vers le bas."
+    },
+    "ids": [
+      "0599"
+    ]
+  },
+  {
+    "id": "thigh-machine",
+    "region": "lower",
+    "photo": "0597",
+    "name": {
+      "en": "Adductor / abductor (thighs)",
+      "fr": "Machine adducteurs / abducteurs"
+    },
+    "find": {
+      "en": "A seat with two padded arms against your knees. Squeeze them together for the inner thighs (adductor), push them apart for the outer thighs (abductor). Some gyms have one machine for each.",
+      "fr": "Un siège avec deux appuis contre tes genoux. Serre-les pour l'intérieur des cuisses (adducteurs), écarte-les pour l'extérieur (abducteurs). Certaines salles ont une machine pour chacun."
+    },
+    "ids": [
+      "0597",
+      "0598"
+    ]
+  },
+  {
+    "id": "standing-calf",
+    "region": "lower",
+    "photo": "0605",
+    "name": {
+      "en": "Standing calf raise machine",
+      "fr": "Machine à mollets debout"
+    },
+    "find": {
+      "en": "Shoulder pads above a small step. You stand with the balls of your feet on the step and rise onto your toes.",
+      "fr": "Des appuis pour les épaules au-dessus d'une petite marche. Tu poses l'avant des pieds sur la marche et tu montes sur la pointe des pieds."
+    },
+    "ids": [
+      "0605",
+      "1253",
+      "2289",
+      "2315"
+    ]
+  },
+  {
+    "id": "seated-calf",
+    "region": "lower",
+    "photo": "0594",
+    "name": {
+      "en": "Seated calf raise machine",
+      "fr": "Machine à mollets assis"
+    },
+    "find": {
+      "en": "A low seat with a pad that sits on top of your knees and a small step for the balls of your feet.",
+      "fr": "Un siège bas avec un appui posé sur tes genoux et une petite marche pour l'avant des pieds."
+    },
+    "ids": [
+      "0594",
+      "2335"
+    ]
+  },
+  {
+    "id": "smith-machine",
+    "region": "lower",
+    "photo": "0770",
+    "name": {
+      "en": "Smith machine",
+      "fr": "Smith machine (barre guidée)"
+    },
+    "find": {
+      "en": "A barbell that slides up and down on two steel rails inside a big frame, with hooks to rack it at any height.",
+      "fr": "Une barre qui glisse de haut en bas sur deux rails en acier dans un grand cadre, avec des crochets pour la poser à n'importe quelle hauteur."
+    },
+    "match": {
+      "equipment": [
+        "smith machine"
+      ]
+    }
+  },
+  {
+    "id": "ab-machine",
+    "region": "core",
+    "photo": "0595",
+    "name": {
+      "en": "Ab crunch machine",
+      "fr": "Machine à abdominaux"
+    },
+    "find": {
+      "en": "A seat with a pad or handles against your chest and rollers for your feet. You curl your upper body forward.",
+      "fr": "Un siège avec un appui ou des poignées contre la poitrine et des boudins pour les pieds. Tu enroules le haut du corps vers l'avant."
+    },
+    "ids": [
+      "0595",
+      "1452",
+      "3760",
+      "0600",
+      "0583"
+    ]
+  },
+  {
+    "id": "back-extension-bench",
+    "region": "core",
+    "photo": "0489",
+    "name": {
+      "en": "Back extension bench",
+      "fr": "Banc à lombaires"
+    },
+    "find": {
+      "en": "A slanted bench with a pad for your hips and a bar to hook your heels under. You bend forward over the pad and come back up.",
+      "fr": "Un banc incliné avec un appui pour les hanches et une barre pour bloquer les talons. Tu te penches en avant par-dessus l'appui puis tu remontes."
+    },
+    "ids": [
+      "0489",
+      "0488",
+      "0573"
+    ]
+  },
+  {
+    "id": "cable-station",
+    "region": "cable",
+    "photo": "0227",
+    "rest": true,
+    "name": {
+      "en": "Cable station",
+      "fr": "Station à poulies"
+    },
+    "find": {
+      "en": "One or two tall towers, each with a weight stack and a pulley that slides up and down. You clip on a handle, a rope or a bar (see below).",
+      "fr": "Une ou deux grandes tours, chacune avec une pile de poids et une poulie réglable en hauteur. Tu y accroches une poignée, une corde ou une barre (voir plus bas)."
+    },
+    "match": {
+      "equipment": [
+        "cable"
+      ]
+    }
+  },
+  {
+    "id": "treadmill",
+    "region": "cardio",
+    "photo": "3666",
+    "name": {
+      "en": "Treadmill",
+      "fr": "Tapis de course"
+    },
+    "find": {
+      "en": "A moving belt with handrails and a screen. Raise the incline for a harder walk.",
+      "fr": "Un tapis roulant avec des rampes et un écran. Augmente l'inclinaison pour une marche plus intense."
+    },
+    "ids": [
+      "3666"
+    ]
+  },
+  {
+    "id": "exercise-bike",
+    "region": "cardio",
+    "photo": "0798",
+    "name": {
+      "en": "Exercise bike",
+      "fr": "Vélo d'appartement"
+    },
+    "find": {
+      "en": "A bike that stays in place. Some have a big fan wheel in front (air bike) and moving handles.",
+      "fr": "Un vélo fixe. Certains ont une grande roue à ventilateur devant (air bike) et des poignées mobiles."
+    },
+    "ids": [
+      "0798",
+      "2138",
+      "2331"
+    ]
+  },
+  {
+    "id": "elliptical",
+    "region": "cardio",
+    "photo": "2141",
+    "name": {
+      "en": "Elliptical trainer",
+      "fr": "Vélo elliptique"
+    },
+    "find": {
+      "en": "Two foot pedals that glide in an oval and two tall moving handles. Easy on the knees.",
+      "fr": "Deux pédales qui glissent en ovale et deux grandes poignées mobiles. Doux pour les genoux."
+    },
+    "ids": [
+      "2141"
+    ]
+  },
+  {
+    "id": "stair-climber",
+    "region": "cardio",
+    "photo": "2311",
+    "name": {
+      "en": "Stair climber",
+      "fr": "Simulateur d'escalier"
+    },
+    "find": {
+      "en": "A machine with a rotating staircase and handrails on both sides.",
+      "fr": "Une machine avec un escalier qui tourne et des rampes de chaque côté."
+    },
+    "ids": [
+      "2311"
+    ]
+  },
+  {
+    "id": "dumbbells",
+    "region": "free",
+    "photo": "0294",
+    "free": true,
+    "name": {
+      "en": "Dumbbells",
+      "fr": "Haltères"
+    },
+    "find": {
+      "en": "Short handles with a weight at each end, lined up on a rack from light to heavy. The number on the end is the weight of one dumbbell.",
+      "fr": "Des poignées courtes avec un poids à chaque bout, rangées sur un rack du plus léger au plus lourd. Le chiffre indique le poids d'un haltère."
+    },
+    "match": {
+      "equipment": [
+        "dumbbell"
+      ]
+    }
+  },
+  {
+    "id": "barbell",
+    "region": "free",
+    "photo": "0043",
+    "free": true,
+    "name": {
+      "en": "Barbell and squat rack",
+      "fr": "Barre et rack à squat"
+    },
+    "find": {
+      "en": "A long bar (usually 20 kg) that you load with round plates. Squats and bench presses are done in a rack with safety bars.",
+      "fr": "Une longue barre (souvent 20 kg) que tu charges avec des disques. Squats et développés se font dans un rack avec des barres de sécurité."
+    },
+    "match": {
+      "equipment": [
+        "barbell",
+        "olympic barbell",
+        "trap bar"
+      ]
+    }
+  },
+  {
+    "id": "ez-bar",
+    "region": "free",
+    "photo": "0447",
+    "free": true,
+    "name": {
+      "en": "EZ bar",
+      "fr": "Barre EZ"
+    },
+    "find": {
+      "en": "A short bar with a zig-zag in the middle that is easier on the wrists. Often sold ready-loaded on a rack.",
+      "fr": "Une barre courte, ondulée au milieu, plus confortable pour les poignets. Souvent déjà chargée et rangée sur un rack."
+    },
+    "match": {
+      "equipment": [
+        "ez barbell"
+      ]
+    }
+  },
+  {
+    "id": "kettlebell",
+    "region": "free",
+    "photo": "0549",
+    "free": true,
+    "name": {
+      "en": "Kettlebells",
+      "fr": "Kettlebells"
+    },
+    "find": {
+      "en": "Round iron weights with a handle on top, like a cannonball.",
+      "fr": "Des poids ronds en fonte avec une poignée sur le dessus, comme un boulet."
+    },
+    "match": {
+      "equipment": [
+        "kettlebell"
+      ]
+    }
+  },
+  {
+    "id": "bands",
+    "region": "free",
+    "photo": "0997",
+    "free": true,
+    "name": {
+      "en": "Resistance bands",
+      "fr": "Élastiques de résistance"
+    },
+    "find": {
+      "en": "Stretchy rubber bands, often colour-coded by strength, hanging near the mats.",
+      "fr": "Des bandes en caoutchouc, souvent de couleurs différentes selon la résistance, rangées près des tapis."
+    },
+    "match": {
+      "equipment": [
+        "band",
+        "resistance band"
+      ]
+    }
+  },
+  {
+    "id": "exercise-ball",
+    "region": "free",
+    "photo": "1314",
+    "free": true,
+    "name": {
+      "en": "Exercise ball",
+      "fr": "Swiss ball"
+    },
+    "find": {
+      "en": "A large inflatable ball, usually stacked near the mats.",
+      "fr": "Un grand ballon gonflable, souvent rangé près des tapis."
+    },
+    "match": {
+      "equipment": [
+        "stability ball"
+      ]
+    }
+  }
+]

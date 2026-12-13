@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Progress</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Barlow:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0F1113}
+a{color:#C8F03C}a:hover{color:#E1FF7A}
+button,input{font-family:inherit}
+</style>
+</helmet>
+<div style="width: 390px; height: 1000px; box-sizing: border-box; background: #0F1113; color: #F2F3F1; font-family: 'Barlow', sans-serif; display: flex; flex-direction: column">
+  <div style="flex: 1; display: flex; flex-direction: column; gap: 14px; padding: 20px 20px 16px; min-height: 0">
+    <div>
+      <div style="font-size: 13px; color: #9BA3AB; font-weight: 500">6 weeks in</div>
+      <h1 style="margin: 4px 0 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 36px; line-height: 1.05">Progress</h1>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; padding: 4px; border-radius: 14px; background: #181B1F">
+      <button type="button" aria-pressed="false" style="height: 36px; border-radius: 10px; border: none; background: transparent; color: #9BA3AB; font-size: 14px; font-weight: 600; cursor: pointer">4 weeks</button>
+      <button type="button" aria-pressed="true" style="height: 36px; border-radius: 10px; border: none; background: #2C3136; color: #F2F3F1; font-size: 14px; font-weight: 700; cursor: pointer">3 months</button>
+      <button type="button" aria-pressed="false" style="height: 36px; border-radius: 10px; border: none; background: transparent; color: #9BA3AB; font-size: 14px; font-weight: 600; cursor: pointer">All time</button>
+    </div>
+
+    <section style="background: #181B1F; border-radius: 20px; padding: 16px">
+      <h2 style="margin: 0; font-size: 15px; font-weight: 600; color: #9BA3AB">Body weight</h2>
+      <div style="display: flex; align-items: baseline; gap: 10px; margin-top: 4px">
+        <span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 40px; line-height: 1">91.6 kg</span>
+        <span style="font-size: 14px; font-weight: 600; color: #F2F3F1">−2.4 kg since you started</span>
+      </div>
+      <svg role="img" aria-label="Body weight by week: 94.0, 93.4, 93.1, 92.5, 92.0, 91.6 kg" width="318" height="134" viewBox="0 0 318 134" style="display: block; margin-top: 12px">
+        <line x1="26" y1="24.3" x2="318" y2="24.3" stroke="#262A2F" stroke-width="1"></line>
+        <line x1="26" y1="52.9" x2="318" y2="52.9" stroke="#262A2F" stroke-width="1"></line>
+        <line x1="26" y1="81.4" x2="318" y2="81.4" stroke="#262A2F" stroke-width="1"></line>
+        <line x1="26" y1="110" x2="318" y2="110" stroke="#2C3136" stroke-width="1"></line>
+        <text x="0" y="28" fill="#848C94" font-size="11" font-family="Barlow, sans-serif">94</text>
+        <text x="0" y="56.5" fill="#848C94" font-size="11" font-family="Barlow, sans-serif">93</text>
+        <text x="0" y="85" fill="#848C94" font-size="11" font-family="Barlow, sans-serif">92</text>
+        <polyline points="36,24.3 90.4,41.4 144.8,50 199.2,67.1 253.6,81.4 306,92.9" fill="none" stroke="{{accent}}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"></polyline>
+        <circle cx="36" cy="24.3" r="4" fill="{{accent}}" stroke="#181B1F" stroke-width="2"></circle>
+        <circle cx="90.4" cy="41.4" r="4" fill="{{accent}}" stroke="#181B1F" stroke-width="2"></circle>
+        <circle cx="144.8" cy="50" r="4" fill="{{accent}}" stroke="#181B1F" stroke-width="2"></circle>
+        <circle cx="199.2" cy="67.1" r="4" fill="{{accent}}" stroke="#181B1F" stroke-width="2"></circle>
+        <circle cx="253.6" cy="81.4" r="4" fill="{{accent}}" stroke="#181B1F" stroke-width="2"></circle>
+        <circle cx="306" cy="92.9" r="5" fill="{{accent}}" stroke="#181B1F" stroke-width="2"></circle>
+        <text x="36" y="128" fill="#848C94" font-size="11" font-family="Barlow, sans-serif" text-anchor="middle">Wk 1</text>
+        <text x="90.4" y="128" fill="#848C94" font-size="11" font-family="Barlow, sans-serif" text-anchor="middle">Wk 2</text>
+        <text x="144.8" y="128" fill="#848C94" font-size="11" font-family="Barlow, sans-serif" text-anchor="middle">Wk 3</text>
+        <text x="199.2" y="128" fill="#848C94" font-size="11" font-family="Barlow, sans-serif" text-anchor="middle">Wk 4</text>
+        <text x="253.6" y="128" fill="#848C94" font-size="11" font-family="Barlow, sans-serif" text-anchor="middle">Wk 5</text>
+        <text x="300" y="128" fill="#848C94" font-size="11" font-family="Barlow, sans-serif" text-anchor="middle">Wk 6</text>
+      </svg>
+    </section>
+
+    <section style="background: #181B1F; border-radius: 20px; padding: 16px">
+      <h2 style="margin: 0 0 6px; font-size: 15px; font-weight: 600; color: #9BA3AB">Getting stronger</h2>
+      <div style="display: flex; align-items: center; gap: 10px; height: 44px; border-bottom: 1px solid #23272C">
+        <span style="flex: 1; font-size: 15px; font-weight: 600">Leg press</span>
+        <span style="font-size: 14px; color: #9BA3AB">80 → 110 kg</span>
+        <span style="min-width: 56px; text-align: right; font-size: 14px; font-weight: 700">+30 kg</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 10px; height: 44px; border-bottom: 1px solid #23272C">
+        <span style="flex: 1; font-size: 15px; font-weight: 600">Lat pulldown</span>
+        <span style="font-size: 14px; color: #9BA3AB">35 → 47.5 kg</span>
+        <span style="min-width: 56px; text-align: right; font-size: 14px; font-weight: 700">+12.5 kg</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 10px; height: 44px">
+        <span style="flex: 1; font-size: 15px; font-weight: 600">Machine chest press</span>
+        <span style="font-size: 14px; color: #9BA3AB">30 → 42.5 kg</span>
+        <span style="min-width: 56px; text-align: right; font-size: 14px; font-weight: 700">+12.5 kg</span>
+      </div>
+    </section>
+
+    <section style="background: #181B1F; border-radius: 20px; padding: 16px">
+      <div style="display: flex; align-items: baseline; justify-content: space-between">
+        <h2 style="margin: 0; font-size: 15px; font-weight: 600; color: #9BA3AB">Workouts, last 4 weeks</h2>
+        <span style="font-size: 15px; font-weight: 700">15 of 16</span>
+      </div>
+      <div role="img" aria-label="15 of 16 planned workouts done; one missed in week 3" style="display: grid; grid-template-columns: repeat(16, minmax(0, 1fr)); gap: 4px; margin-top: 12px">
+        <span style="height: 18px; border-radius: 4px; background: {{accent}}"></span>
+        <span style="height: 18px; border-radius: 4px; background: {{accent}}"></span>
+        <span style="height: 18px; border-radius: 4px; background: {{accent}}"></span>
+        <span style="height: 18px; border-radius: 4px; background: {{accent}}"></span>
+        <span style="height: 18px; border-radius: 4px; background: {{accent}}"></span>
+        <span style="height: 18px; border-radius: 4px; background: {{accent}}"></span>
+        <span style="height: 18px; border-radius: 4px; background: {{accent}}"></span>
+        <span style="height: 18px; border-radius: 4px; background: {{accent}}"></span>
+        <span style="height: 18px; border-radius: 4px; background: {{accent}}"></span>
+        <span style="height: 18px; box-sizing: border-box; border-radius: 4px; border: 1px dashed #5A6168"></span>
+        <span style="height: 18px; border-radius: 4px; background: {{accent}}"></span>
+        <span style="height: 18px; border-radius: 4px; background: {{accent}}"></span>
+        <span style="height: 18px; border-radius: 4px; background: {{accent}}"></span>
+        <span style="height: 18px; border-radius: 4px; background: {{accent}}"></span>
+        <span style="height: 18px; border-radius: 4px; background: {{accent}}"></span>
+        <span style="height: 18px; border-radius: 4px; background: {{accent}}"></span>
+      </div>
+    </section>
+
+    <section style="background: #181B1F; border-radius: 20px; padding: 16px">
+      <h2 style="margin: 0 0 10px; font-size: 15px; font-weight: 600; color: #9BA3AB">Sets per muscle, this week</h2>
+      <div style="display: flex; flex-direction: column; gap: 8px">
+        <div style="display: grid; grid-template-columns: 76px 1fr 28px; gap: 10px; align-items: center">
+          <span style="font-size: 14px">Legs</span>
+          <span style="height: 8px; border-radius: 4px; background: #23272C"><span style="display: block; width: 100%; height: 8px; border-radius: 4px; background: {{accent}}"></span></span>
+          <span style="font-size: 14px; font-weight: 700; text-align: right">20</span>
+        </div>
+        <div style="display: grid; grid-template-columns: 76px 1fr 28px; gap: 10px; align-items: center">
+          <span style="font-size: 14px">Back</span>
+          <span style="height: 8px; border-radius: 4px; background: #23272C"><span style="display: block; width: 60%; height: 8px; border-radius: 4px; background: {{accent}}"></span></span>
+          <span style="font-size: 14px; font-weight: 700; text-align: right">12</span>
+        </div>
+        <div style="display: grid; grid-template-columns: 76px 1fr 28px; gap: 10px; align-items: center">
+          <span style="font-size: 14px">Arms</span>
+          <span style="height: 8px; border-radius: 4px; background: #23272C"><span style="display: block; width: 40%; height: 8px; border-radius: 4px; background: {{accent}}"></span></span>
+          <span style="font-size: 14px; font-weight: 700; text-align: right">8</span>
+        </div>
+        <div style="display: grid; grid-template-columns: 76px 1fr 28px; gap: 10px; align-items: center">
+          <span style="font-size: 14px">Chest</span>
+          <span style="height: 8px; border-radius: 4px; background: #23272C"><span style="display: block; width: 30%; height: 8px; border-radius: 4px; background: {{accent}}"></span></span>
+          <span style="font-size: 14px; font-weight: 700; text-align: right">6</span>
+        </div>
+        <div style="display: grid; grid-template-columns: 76px 1fr 28px; gap: 10px; align-items: center">
+          <span style="font-size: 14px">Shoulders</span>
+          <span style="height: 8px; border-radius: 4px; background: #23272C"><span style="display: block; width: 30%; height: 8px; border-radius: 4px; background: {{accent}}"></span></span>
+          <span style="font-size: 14px; font-weight: 700; text-align: right">6</span>
+        </div>
+        <div style="display: grid; grid-template-columns: 76px 1fr 28px; gap: 10px; align-items: center">
+          <span style="font-size: 14px">Core</span>
+          <span style="height: 8px; border-radius: 4px; background: #23272C"><span style="display: block; width: 30%; height: 8px; border-radius: 4px; background: {{accent}}"></span></span>
+          <span style="font-size: 14px; font-weight: 700; text-align: right">6</span>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <nav aria-label="Main" style="height: 72px; flex-shrink: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid #23272C; background: #14171A">
+    <a href="Today.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #8C949C; font-size: 12px; font-weight: 600">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5v11M17.5 6.5v11M3.5 9v6M20.5 9v6M6.5 12h11"></path></svg>
+      <span>Today</span>
+    </a>
+    <a href="Plan.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #8C949C; font-size: 12px; font-weight: 600">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg>
+      <span>Plan</span>
+    </a>
+    <a href="Library.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #8C949C; font-size: 12px; font-weight: 600">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1.5"></rect><rect x="13" y="4" width="7" height="7" rx="1.5"></rect><rect x="4" y="13" width="7" height="7" rx="1.5"></rect><rect x="13" y="13" width="7" height="7" rx="1.5"></rect></svg>
+      <span>Exercises</span>
+    </a>
+    <a href="Progress.dc.html" aria-current="page" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: {{accent}}; font-size: 12px; font-weight: 700">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16"></path><path d="M5 15l4-4 3 3 6-7"></path><path d="M14 7h4v4"></path></svg>
+      <span>Progress</span>
+    </a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#C8F03C","options":["#C8F03C","#FF7A3D","#3DD9EB","#B69CFF"]},"$preview":{"width":390,"height":1000}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { accent: this.props.accent ?? '#C8F03C' };
+  }
+}
+</script>
+</body>
+</html>

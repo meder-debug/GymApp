@@ -1,0 +1,25 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Main.dc.html": {"h": 844, "is_interactive": true, "radius": 28, "title": "1 · Setup — your goal", "w": 390, "x": 0, "y": 0},
+    "Plan.dc.html": {"h": 844, "is_interactive": true, "radius": 28, "title": "2 · Your plan", "w": 390, "x": 470, "y": 0},
+    "Today.dc.html": {"h": 844, "is_interactive": true, "radius": 28, "title": "3 · Today", "w": 390, "x": 940, "y": 0},
+    "Workout.dc.html": {"h": 844, "is_interactive": true, "radius": 28, "title": "4 · Workout in progress", "w": 390, "x": 1410, "y": 0},
+    "Swap.dc.html": {"h": 844, "is_interactive": true, "radius": 28, "title": "5 · Machine taken? Swap", "w": 390, "x": 0, "y": 1264},
+    "Library.dc.html": {"h": 900, "is_interactive": true, "radius": 28, "title": "6 · Exercises by muscle", "w": 390, "x": 470, "y": 1264},
+    "Machines.dc.html": {"h": 1010, "is_interactive": true, "radius": 28, "title": "7 · Exercises by machine (scrolls)", "w": 390, "x": 940, "y": 1264},
+    "Exercise.dc.html": {"h": 1330, "is_interactive": true, "radius": 28, "title": "8 · How to do it (scrolls)", "w": 390, "x": 1410, "y": 1264},
+    "Progress.dc.html": {"h": 1000, "is_interactive": true, "radius": 28, "title": "9 · Progress (scrolls)", "w": 390, "x": 1880, "y": 1264}
+  },
+  "createdOnFiles": {"at": "2026-10-05T12:00:00Z", "v": 1},
+  "designSystems": [],
+  "launch": {"view": "canvas"},
+  "notes": {
+    "row1": {"kind": "title1", "maxW": 1800, "text": "Set up, then train", "w": 240, "x": 0, "y": -300},
+    "row2": {"kind": "title1", "maxW": 2270, "text": "Swap, learn, track", "w": 240, "x": 0, "y": 964}
+  },
+  "order": ["Main.dc.html", "Plan.dc.html", "Today.dc.html", "Workout.dc.html", "Swap.dc.html", "Library.dc.html", "Machines.dc.html", "Exercise.dc.html", "Progress.dc.html"],
+  "pages": [],
+  "title": "Gym App Mockup"
+}

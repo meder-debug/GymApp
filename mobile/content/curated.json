@@ -1,0 +1,427 @@
+{
+  "0577": {"pop": 1, "en": "Machine chest press", "fr": "Développé couché à la machine", "tp": "push",
+    "mistakes": {
+      "en": ["Seat too high or too low. The handles should line up with the middle of your chest.", "Shoulders rolling forward at the end. Keep your shoulder blades back against the pad.", "Letting the weight crash back. Bring it back slowly over 2–3 seconds."],
+      "fr": ["Siège trop haut ou trop bas : les poignées doivent être au niveau du milieu de la poitrine.", "Épaules qui partent vers l'avant en fin de poussée. Garde les omoplates collées au dossier.", "Laisser retomber la charge. Ramène-la lentement, en 2 à 3 secondes."]
+    }},
+  "0289": {"pop": 2, "en": "Dumbbell bench press", "fr": "Développé couché aux haltères",
+    "mistakes": {
+      "en": ["Elbows flared straight out to the sides. Keep them about 45° from your body.", "Bouncing the dumbbells off your chest. Stop just above it and press up.", "Feet in the air. Keep them flat on the floor for balance."],
+      "fr": ["Coudes écartés à 90°. Garde-les à environ 45° du corps.", "Faire rebondir les haltères sur la poitrine. Arrête-toi juste au-dessus et repousse.", "Pieds en l'air. Garde-les bien à plat au sol pour l'équilibre."]
+    }},
+  "0025": {"pop": 3, "en": "Barbell bench press", "fr": "Développé couché à la barre",
+    "mistakes": {
+      "en": ["Training heavy without a spotter or safety bars. Set the rack's safety bars just below chest height.", "Bouncing the bar off your chest.", "Lifting your bottom off the bench to push harder."],
+      "fr": ["Charger lourd sans partenaire ni barres de sécurité. Règle les sécurités juste sous la hauteur de la poitrine.", "Faire rebondir la barre sur la poitrine.", "Décoller les fesses du banc pour pousser plus fort."]
+    }},
+  "0314": {"pop": 4, "en": "Incline dumbbell press", "fr": "Développé incliné aux haltères",
+    "mistakes": {
+      "en": ["Bench too steep. About 30° works the upper chest; steeper turns it into a shoulder press.", "Dumbbells drifting over your face. Press up over your upper chest.", "Arching your back off the bench."],
+      "fr": ["Banc trop incliné. Environ 30° pour le haut des pectoraux ; plus, cela devient un développé épaules.", "Haltères qui partent au-dessus du visage. Pousse au-dessus du haut de la poitrine.", "Cambrer le dos en le décollant du banc."]
+    }},
+  "1299": {"pop": 5, "en": "Incline machine press", "fr": "Développé incliné à la machine", "tp": "push",
+    "mistakes": {
+      "en": ["Seat set so the handles are at your neck. They should start level with your upper chest.", "Locking your elbows hard at the top."],
+      "fr": ["Siège réglé avec les poignées au niveau du cou. Elles doivent partir au niveau du haut de la poitrine.", "Verrouiller les coudes violemment en haut."]
+    }},
+  "0596": {"pop": 6, "en": "Pec deck (chest fly)", "fr": "Pec deck (butterfly)",
+    "mistakes": {
+      "en": ["Letting the handles pull your arms too far back. Stop when you feel a light stretch.", "Pushing with your hands instead of squeezing with your chest. Keep a soft bend in the elbows."],
+      "fr": ["Laisser les poignées tirer les bras trop loin en arrière. Arrête-toi à un léger étirement.", "Pousser avec les mains au lieu de serrer avec les pectoraux. Garde les coudes légèrement fléchis."]
+    }},
+  "0227": {"pop": 7, "en": "Cable chest fly", "fr": "Écarté à la poulie (vis-à-vis)",
+    "mistakes": {
+      "en": ["Bending and straightening your elbows, which turns it into a press. Keep the same small bend all the way.", "Leaning forward too much and using your body weight."],
+      "fr": ["Plier puis tendre les coudes, ce qui en fait un développé. Garde la même légère flexion tout du long.", "Trop se pencher en avant et utiliser le poids du corps."]
+    }},
+  "0308": {"pop": 8, "en": "Dumbbell fly", "fr": "Écarté couché aux haltères",
+    "mistakes": {
+      "en": ["Going too heavy. Light dumbbells are enough; the stretch does the work.", "Lowering the arms below the level of the bench, which strains the shoulders."],
+      "fr": ["Prendre trop lourd. Des haltères légers suffisent, c'est l'étirement qui travaille.", "Descendre les bras sous le niveau du banc, ce qui force sur les épaules."]
+    }},
+  "0662": {"pop": 9, "en": "Push-up", "fr": "Pompe",
+    "mistakes": {
+      "en": ["Hips sagging towards the floor. Squeeze your bottom and belly so your body stays straight.", "Only going halfway down. Lower until your chest is a fist's height from the floor.", "Too hard for now? Do them with your hands on a bench or a wall."],
+      "fr": ["Hanches qui s'affaissent vers le sol. Serre les fessiers et le ventre pour rester bien droit.", "Ne descendre qu'à moitié. Descends jusqu'à une hauteur de poing du sol.", "Trop difficile pour l'instant ? Fais-les les mains sur un banc ou contre un mur."]
+    }},
+  "0659": {"pop": 10, "en": "Wall push-up", "fr": "Pompe contre le mur",
+    "mistakes": {
+      "en": ["Standing too close to the wall. Step back until your body leans at an angle.", "Letting your hips stick out. Keep a straight line from head to heels."],
+      "fr": ["Être trop près du mur. Recule jusqu'à ce que ton corps soit incliné.", "Laisser les fesses ressortir. Garde une ligne droite de la tête aux talons."]
+    }},
+  "0576": {"en": "Plate-loaded chest press", "fr": "Développé couché à la machine (à disques)", "tp": "push"},
+  "0047": {"pop": 11, "en": "Incline barbell bench press", "fr": "Développé incliné à la barre"},
+
+  "0150": {"pop": 1, "en": "Lat pulldown", "fr": "Tirage vertical (lat pulldown)", "tp": "pull",
+    "mistakes": {
+      "en": ["Pulling the bar behind your neck. It strains the shoulders.", "Swinging your body to move the weight. If you need to, it is too heavy.", "Letting the bar yank your arms up. Control it all the way back."],
+      "fr": ["Tirer la barre derrière la nuque. Cela force sur les épaules.", "Balancer le corps pour bouger la charge. Si tu en as besoin, c'est trop lourd.", "Laisser la barre te tirer les bras vers le haut. Contrôle la remontée jusqu'au bout."]
+    }},
+  "0861": {"pop": 2, "en": "Seated cable row", "fr": "Tirage horizontal à la poulie", "tp": "pull",
+    "steps": {"en": ["Sit on the bench with your feet on the footrests and your knees slightly bent.", "Hold the V-handle with your palms facing each other, arms straight, back tall.", "Pull the handle to your belly, elbows close to your sides, squeezing your shoulder blades together.", "Pause for a moment, then let the handle go back slowly until your arms are straight. Keep your back still."], "fr": ["Assieds-toi sur le banc, les pieds sur les repose-pieds et les genoux légèrement fléchis.", "Tiens la poignée en V, paumes face à face, bras tendus, dos bien droit.", "Tire la poignée vers ton ventre, coudes près du corps, en serrant les omoplates.", "Marque une courte pause, puis laisse revenir la poignée lentement jusqu'à bras tendus. Garde le dos immobile."]},
+    "mistakes": {
+      "en": ["Rocking far back and forth. Your upper body stays almost still.", "Rounding your lower back as the handle goes forward. Sit tall.", "Shrugging your shoulders up to your ears."],
+      "fr": ["Basculer loin en avant et en arrière. Le buste reste presque immobile.", "Arrondir le bas du dos quand la poignée repart. Tiens-toi bien droit.", "Hausser les épaules vers les oreilles."]
+    }},
+  "1350": {"pop": 3, "en": "Machine seated row", "fr": "Rowing assis à la machine", "tp": "pull",
+    "mistakes": {
+      "en": ["Seat too low, so you pull towards your shoulders. The handles should reach the middle of your chest.", "Lifting your chest off the pad to jerk the weight."],
+      "fr": ["Siège trop bas : tu tires vers les épaules. Les poignées doivent arriver au milieu de la poitrine.", "Décoller la poitrine de l'appui pour donner un à-coup."]
+    }},
+  "0581": {"pop": 4, "en": "Machine high row", "fr": "Tirage haut à la machine", "tp": "pull",
+    "mistakes": {
+      "en": ["Pulling with your arms only. Think of driving your elbows down and back.", "Letting the handles snap back up."],
+      "fr": ["Tirer seulement avec les bras. Pense à ramener les coudes vers le bas et l'arrière.", "Laisser les poignées remonter d'un coup."]
+    }},
+  "0292": {"pop": 5, "en": "One-arm dumbbell row", "fr": "Rowing unilatéral à l'haltère",
+    "mistakes": {
+      "en": ["Twisting your body to lift the dumbbell. Keep your shoulders square to the floor.", "Rounding your back. Keep it flat, like a table.", "Pulling towards your chest. Pull towards your hip."],
+      "fr": ["Tourner le buste pour soulever l'haltère. Garde les épaules parallèles au sol.", "Arrondir le dos. Garde-le plat comme une table.", "Tirer vers la poitrine. Tire vers la hanche."]
+    }},
+  "0027": {"pop": 6, "en": "Barbell row", "fr": "Rowing barre buste penché",
+    "mistakes": {
+      "en": ["Standing up more with each rep. Hold the same forward lean.", "Rounding your lower back. Start light until the position feels solid."],
+      "fr": ["Se redresser un peu plus à chaque répétition. Garde la même inclinaison.", "Arrondir le bas du dos. Commence léger tant que la position n'est pas solide."]
+    }},
+  "0017": {"pop": 7, "en": "Assisted pull-up", "fr": "Traction assistée",
+    "mistakes": {
+      "en": ["Thinking more weight is harder. On this machine more weight means more help.", "Dropping down fast. Lower yourself slowly until your arms are straight."],
+      "fr": ["Croire que plus de poids est plus dur. Sur cette machine, plus de poids = plus d'aide.", "Redescendre vite. Descends lentement jusqu'aux bras tendus."]
+    }},
+  "0652": {"pop": 8, "en": "Pull-up", "fr": "Traction",
+    "mistakes": {
+      "en": ["Kicking your legs to get up. Keep them still.", "Half reps. Start from straight arms each time.", "Can't do one yet? Use the assisted pull-up machine or the lat pulldown."],
+      "fr": ["Donner des coups de jambes pour monter. Garde-les immobiles.", "Faire des demi-répétitions. Repars bras tendus à chaque fois.", "Pas encore de traction ? Utilise la machine assistée ou le tirage vertical."]
+    }},
+  "1326": {"pop": 9, "en": "Chin-up", "fr": "Traction en supination",
+    "mistakes": {
+      "en": ["Craning your neck to get your chin over the bar. Pull your chest up instead.", "Swinging between reps."],
+      "fr": ["Tendre le cou pour passer le menton. Tire plutôt la poitrine vers la barre.", "Se balancer entre les répétitions."]
+    }},
+  "0606": {"pop": 10, "en": "T-bar row", "fr": "Rowing T-bar",
+    "mistakes": {
+      "en": ["Rounding your back to reach the handles. Bend at the hips with a flat back.", "Jerking the weight up with your legs."],
+      "fr": ["Arrondir le dos pour attraper les poignées. Penche-toi depuis les hanches, dos plat.", "Donner un coup de jambes pour monter la charge."]
+    }},
+  "0032": {"pop": 11, "en": "Deadlift", "fr": "Soulevé de terre",
+    "mistakes": {
+      "en": ["Rounding your back. Learn it light, ideally with a coach, before going heavy.", "Bar drifting away from your legs. Keep it close all the way.", "Leaning back at the top. Just stand tall."],
+      "fr": ["Arrondir le dos. Apprends-le léger, idéalement avec un coach, avant de charger.", "Barre qui s'éloigne des jambes. Garde-la collée tout du long.", "Se pencher en arrière en haut. Tiens-toi simplement droit."]
+    }},
+  "0238": {"pop": 12, "en": "Straight-arm cable pulldown", "fr": "Pull-over à la poulie haute", "tp": "pull"},
+  "3563": {"pop": 13, "en": "Single-arm cable pulldown", "fr": "Tirage vertical unilatéral à la poulie", "tp": "pull"},
+  "0245": {"pop": 14, "en": "Underhand lat pulldown", "fr": "Tirage vertical prise supination", "tp": "pull"},
+  "0406": {"pop": 15, "en": "Dumbbell shrug", "fr": "Shrug aux haltères (haussement d'épaules)",
+    "mistakes": {
+      "en": ["Rolling your shoulders in circles. Just lift straight up and lower.", "Bending your elbows. Your arms only hold the weight."],
+      "fr": ["Faire des cercles avec les épaules. Monte et descends simplement à la verticale.", "Plier les coudes. Les bras ne font que tenir la charge."]
+    }},
+
+  "0587": {"pop": 1, "en": "Machine shoulder press", "fr": "Développé épaules à la machine", "tp": "push",
+    "mistakes": {
+      "en": ["Seat so low that the handles start above your head. They should start at shoulder height.", "Arching your lower back off the pad.", "Locking your elbows hard at the top."],
+      "fr": ["Siège si bas que les poignées partent au-dessus de la tête. Elles doivent partir à hauteur d'épaules.", "Cambrer le bas du dos en le décollant du dossier.", "Verrouiller les coudes violemment en haut."]
+    }},
+  "0405": {"pop": 2, "en": "Dumbbell shoulder press", "fr": "Développé épaules aux haltères",
+    "mistakes": {
+      "en": ["Arching your back to push the weight up. Keep your back against the bench.", "Lowering the dumbbells only halfway. Bring them down to ear level."],
+      "fr": ["Cambrer le dos pour pousser. Garde le dos contre le banc.", "Ne descendre qu'à moitié. Ramène les haltères au niveau des oreilles."]
+    }},
+  "0334": {"pop": 3, "en": "Dumbbell lateral raise", "fr": "Élévations latérales aux haltères",
+    "mistakes": {
+      "en": ["Swinging the weights up. Use light dumbbells and lift slowly.", "Lifting higher than your shoulders. Stop at shoulder height.", "Shrugging. Keep your shoulders down, away from your ears."],
+      "fr": ["Lancer les haltères. Prends léger et monte lentement.", "Monter plus haut que les épaules. Arrête-toi à hauteur d'épaules.", "Hausser les épaules. Garde-les basses, loin des oreilles."]
+    }},
+  "0178": {"pop": 4, "en": "Cable lateral raise", "fr": "Élévation latérale à la poulie"},
+  "0584": {"pop": 5, "en": "Machine lateral raise", "fr": "Élévations latérales à la machine",
+    "mistakes": {
+      "en": ["Seat height wrong: the machine's pivot should line up with your shoulder.", "Pushing with your hands. Lead with your elbows."],
+      "fr": ["Mauvaise hauteur de siège : l'axe de la machine doit être aligné avec ton épaule.", "Pousser avec les mains. Mène le mouvement avec les coudes."]
+    }},
+  "0602": {"pop": 6, "en": "Reverse pec deck (rear shoulders)", "fr": "Oiseau à la machine (pec deck inversé)", "tp": "pull",
+    "mistakes": {
+      "en": ["Going too heavy and pulling with your back. The rear shoulders are small: go light.", "Bending your elbows a lot. Keep a small, fixed bend."],
+      "fr": ["Prendre trop lourd et tirer avec le dos. L'arrière d'épaule est petit : prends léger.", "Plier beaucoup les coudes. Garde une légère flexion fixe."]
+    }},
+  "0203": {"pop": 7, "en": "Face pull (cable rope)", "fr": "Face pull à la corde", "tp": "pull",
+    "mistakes": {
+      "en": ["Cable set too low. Set the pulley at face height or a little above.", "Leaning back to use body weight."],
+      "fr": ["Poulie trop basse. Règle-la à hauteur du visage ou un peu au-dessus.", "Se pencher en arrière pour utiliser le poids du corps."]
+    }},
+  "0383": {"pop": 8, "en": "Dumbbell reverse fly", "fr": "Oiseau aux haltères", "tp": "pull"},
+  "2137": {"pop": 9, "en": "Arnold press", "fr": "Développé Arnold"},
+  "0603": {"en": "Landmine shoulder press", "fr": "Développé épaule au landmine"},
+  "0590": {"en": "One-arm landmine press", "fr": "Développé unilatéral au landmine"},
+
+  "0294": {"pop": 1, "en": "Dumbbell curl", "fr": "Curl aux haltères",
+    "mistakes": {
+      "en": ["Swinging your back to lift the weight. Stand still, elbows by your sides.", "Elbows drifting forward at the top.", "Dropping the weight down. Lower it slowly."],
+      "fr": ["Balancer le dos pour monter la charge. Reste immobile, coudes le long du corps.", "Coudes qui avancent en haut du mouvement.", "Laisser tomber la charge. Redescends lentement."]
+    }},
+  "0313": {"pop": 2, "en": "Hammer curl", "fr": "Curl marteau",
+    "mistakes": {
+      "en": ["Turning your wrists. Palms face each other the whole time.", "Swinging the dumbbells."],
+      "fr": ["Tourner les poignets. Les paumes restent face à face tout du long.", "Balancer les haltères."]
+    }},
+  "0868": {"pop": 3, "en": "Cable curl", "fr": "Curl à la poulie basse",
+    "mistakes": {
+      "en": ["Standing too far from the machine so the cable pulls you forward.", "Elbows moving back and forth. Pin them to your sides."],
+      "fr": ["Être trop loin de la machine : le câble te tire vers l'avant.", "Coudes qui bougent d'avant en arrière. Colle-les au corps."]
+    }},
+  "0592": {"pop": 4, "en": "Machine preacher curl", "fr": "Curl pupitre à la machine",
+    "mistakes": {
+      "en": ["Seat too high, so your armpits are not on the top of the pad.", "Letting the arms snap straight at the bottom. Lower slowly."],
+      "fr": ["Siège trop haut : les aisselles doivent être en haut du pupitre.", "Laisser les bras se tendre d'un coup en bas. Descends lentement."]
+    }},
+  "0031": {"pop": 5, "en": "Barbell curl", "fr": "Curl à la barre"},
+  "0315": {"pop": 6, "en": "Incline dumbbell curl", "fr": "Curl incliné aux haltères"},
+  "0447": {"pop": 7, "en": "EZ-bar curl", "fr": "Curl à la barre EZ"},
+
+  "0200": {"pop": 1, "en": "Rope triceps pushdown", "fr": "Extension triceps à la corde (poulie haute)",
+    "mistakes": {
+      "en": ["Elbows moving forward and back. Keep them pinned to your sides.", "Leaning over the rope to push with your body.", "Not straightening the arms fully. Spread the rope at the bottom."],
+      "fr": ["Coudes qui bougent. Garde-les collés au corps.", "Se pencher sur la corde pour pousser avec le corps.", "Ne pas tendre complètement les bras. Écarte la corde en bas."]
+    }},
+  "0201": {"pop": 2, "en": "Cable triceps pushdown", "fr": "Extension triceps à la poulie haute",
+    "mistakes": {
+      "en": ["Elbows flaring out to the sides.", "Letting the bar rise above your chest between reps."],
+      "fr": ["Coudes qui s'écartent sur les côtés.", "Laisser la barre remonter au-dessus de la poitrine entre les répétitions."]
+    }},
+  "0194": {"pop": 3, "en": "Overhead cable triceps extension", "fr": "Extension triceps à la poulie, au-dessus de la tête"},
+  "0351": {"pop": 4, "en": "Dumbbell skull crusher", "fr": "Barre au front aux haltères",
+    "mistakes": {
+      "en": ["Moving your upper arms. Only the elbows bend.", "Going heavy too soon. Start light; the elbows need time to get used to it."],
+      "fr": ["Bouger les bras. Seuls les coudes se plient.", "Charger trop tôt. Commence léger, les coudes ont besoin de s'habituer."]
+    }},
+  "0060": {"pop": 5, "en": "Skull crusher (barbell)", "fr": "Barre au front"},
+  "1451": {"pop": 6, "en": "Machine triceps dip", "fr": "Dips à la machine",
+    "mistakes": {
+      "en": ["Leaning forward a lot. Sit tall to keep the work on the triceps.", "Letting the handles rise above elbow level, which strains the shoulders."],
+      "fr": ["Trop se pencher en avant. Reste droit pour travailler les triceps.", "Laisser remonter les poignées au-dessus des coudes, ce qui force sur les épaules."]
+    }},
+  "0814": {"pop": 7, "en": "Triceps dip", "fr": "Dips triceps",
+    "mistakes": {
+      "en": ["Going too deep. Stop when your upper arms are level with the floor.", "Shoulders creeping up to your ears."],
+      "fr": ["Descendre trop bas. Arrête-toi quand les bras sont parallèles au sol.", "Épaules qui remontent vers les oreilles."]
+    }},
+  "0129": {"pop": 8, "en": "Bench dip", "fr": "Dips sur banc",
+    "mistakes": {
+      "en": ["Hips drifting away from the bench. Stay close to it.", "Going so low that the front of your shoulders hurts."],
+      "fr": ["Hanches qui s'éloignent du banc. Reste près de lui.", "Descendre si bas que l'avant des épaules fait mal."]
+    }},
+  "0333": {"pop": 9, "en": "Dumbbell kickback", "fr": "Kickback aux haltères"},
+
+  "0739": {"pop": 1, "en": "Leg press", "fr": "Presse à cuisses",
+    "mistakes": {
+      "en": ["Bottom lifting off the seat at the bottom. Only go as low as you can with your back flat.", "Locking your knees straight at the top. Keep a slight bend.", "Knees caving in. Push them out in line with your toes."],
+      "fr": ["Fesses qui décollent du siège en bas. Ne descends que tant que le dos reste plaqué.", "Verrouiller les genoux en haut. Garde une légère flexion.", "Genoux qui rentrent vers l'intérieur. Pousse-les dans l'axe des pieds."]
+    }},
+  "0743": {"pop": 2, "en": "Hack squat", "fr": "Hack squat",
+    "mistakes": {
+      "en": ["Heels lifting off the platform. Push through your whole foot.", "Going deeper than you can control."],
+      "fr": ["Talons qui décollent de la plateforme. Pousse avec tout le pied.", "Descendre plus bas que ce que tu contrôles."]
+    }},
+  "1760": {"pop": 3, "en": "Goblet squat", "fr": "Squat gobelet",
+    "mistakes": {
+      "en": ["Heels lifting. Sit back and down, weight on your whole foot.", "Leaning forward. Hold the dumbbell close to your chest and keep it upright.", "Knees caving in."],
+      "fr": ["Talons qui décollent. Descends en arrière, poids sur tout le pied.", "Se pencher en avant. Tiens l'haltère contre la poitrine et reste droit.", "Genoux qui rentrent vers l'intérieur."]
+    }},
+  "0043": {"pop": 4, "en": "Barbell back squat", "fr": "Squat à la barre",
+    "mistakes": {
+      "en": ["Squatting heavy outside a rack. Always use the safety bars.", "Knees caving in.", "Rounding your lower back at the bottom. Only go as low as you can with a flat back."],
+      "fr": ["Squatter lourd hors d'un rack. Utilise toujours les barres de sécurité.", "Genoux qui rentrent vers l'intérieur.", "Arrondir le bas du dos en bas. Ne descends que tant que le dos reste plat."]
+    }},
+  "0770": {"pop": 5, "en": "Smith machine squat", "fr": "Squat à la Smith machine",
+    "mistakes": {
+      "en": ["Feet directly under the bar. Put them a little in front so you can sit back.", "Forgetting to twist the bar to unhook and re-hook it."],
+      "fr": ["Pieds juste sous la barre. Avance-les un peu pour pouvoir t'asseoir en arrière.", "Oublier de tourner la barre pour la décrocher et la raccrocher."]
+    }},
+  "0585": {"pop": 6, "en": "Leg extension", "fr": "Leg extension",
+    "mistakes": {
+      "en": ["Knee not lined up with the machine's pivot. Adjust the back pad.", "Kicking the weight up fast. Lift, pause, lower slowly."],
+      "fr": ["Genou pas aligné avec l'axe de la machine. Règle le dossier.", "Donner un coup de pied. Monte, marque une pause, redescends lentement."]
+    }},
+  "0586": {"pop": 7, "en": "Lying leg curl", "fr": "Leg curl allongé",
+    "mistakes": {
+      "en": ["Hips lifting off the bench as you curl. Press them down.", "Roller on your calves. It should sit just above your heels."],
+      "fr": ["Hanches qui décollent du banc. Plaque-les.", "Boudin sur les mollets. Il doit être juste au-dessus des talons."]
+    }},
+  "0599": {"pop": 8, "en": "Seated leg curl", "fr": "Leg curl assis",
+    "mistakes": {
+      "en": ["Thigh pad left loose. Lock it down on your thighs.", "Letting the roller fly back up. Control it."],
+      "fr": ["Appui des cuisses mal serré. Bloque-le bien sur les cuisses.", "Laisser remonter le boudin d'un coup. Contrôle-le."]
+    }},
+  "1459": {"pop": 9, "en": "Dumbbell Romanian deadlift", "fr": "Soulevé de terre roumain aux haltères",
+    "mistakes": {
+      "en": ["Bending your knees a lot. It is a hip hinge: push your bottom back.", "Rounding your back. Stop when you feel the stretch behind your thighs.", "Dumbbells drifting away from your legs."],
+      "fr": ["Plier beaucoup les genoux. C'est une bascule des hanches : pousse les fesses en arrière.", "Arrondir le dos. Arrête-toi quand tu sens l'étirement derrière les cuisses.", "Haltères qui s'éloignent des jambes."]
+    }},
+  "0085": {"pop": 10, "en": "Romanian deadlift", "fr": "Soulevé de terre roumain"},
+  "1460": {"pop": 11, "en": "Walking lunge", "fr": "Fentes marchées",
+    "mistakes": {
+      "en": ["Steps too short, so the front knee shoots forward.", "Back knee slamming the floor. Lower it gently."],
+      "fr": ["Pas trop courts : le genou avant part trop loin.", "Genou arrière qui tape le sol. Pose-le en douceur."]
+    }},
+  "0336": {"pop": 12, "en": "Dumbbell lunge", "fr": "Fentes aux haltères"},
+  "0410": {"pop": 13, "en": "Bulgarian split squat", "fr": "Squat bulgare aux haltères",
+    "mistakes": {
+      "en": ["Front foot too close to the bench. Step far enough forward to drop straight down.", "Pushing off the back foot. Most of the work is in the front leg."],
+      "fr": ["Pied avant trop près du banc. Avance assez pour descendre à la verticale.", "Pousser avec le pied arrière. Le travail se fait surtout sur la jambe avant."]
+    }},
+  "0431": {"pop": 14, "en": "Dumbbell step-up", "fr": "Montée sur banc aux haltères", "tp": "lift"},
+  "1409": {"pop": 15, "en": "Barbell glute bridge", "fr": "Pont fessier à la barre",
+    "mistakes": {
+      "en": ["Arching your lower back at the top. Squeeze your bottom and tuck your ribs.", "Feet too far away, so you feel it in your hamstrings."],
+      "fr": ["Cambrer le bas du dos en haut. Serre les fessiers et rentre les côtes.", "Pieds trop loin : tu le sens dans les ischios."]
+    }},
+  "3013": {"pop": 16, "en": "Glute bridge", "fr": "Pont fessier"},
+  "0228": {"pop": 17, "en": "Cable glute kickback", "fr": "Kickback fessier à la poulie", "tp": "push"},
+  "0597": {"pop": 18, "en": "Hip abduction machine (outer thigh)", "fr": "Abducteurs à la machine (extérieur des cuisses)", "tp": "push"},
+  "0598": {"pop": 19, "en": "Hip adduction machine (inner thigh)", "fr": "Adducteurs à la machine (intérieur des cuisses)", "tp": "squeeze"},
+  "0605": {"pop": 20, "en": "Standing calf raise machine", "fr": "Mollets debout à la machine",
+    "mistakes": {
+      "en": ["Bouncing quickly. Pause at the top and at the bottom stretch.", "Bending your knees to help."],
+      "fr": ["Rebondir rapidement. Marque une pause en haut et en bas.", "Plier les genoux pour aider."]
+    }},
+  "0594": {"pop": 21, "en": "Seated calf raise", "fr": "Mollets assis à la machine"},
+  "0417": {"pop": 22, "en": "Dumbbell calf raise", "fr": "Mollets debout aux haltères"},
+  "1373": {"pop": 23, "en": "Bodyweight calf raise", "fr": "Extension des mollets au poids du corps"},
+  "1685": {"pop": 24, "en": "Bodyweight squat", "fr": "Squat au poids du corps",
+    "mistakes": {
+      "en": ["Heels lifting off the floor.", "Knees caving in. Push them out over your toes."],
+      "fr": ["Talons qui décollent du sol.", "Genoux qui rentrent. Pousse-les dans l'axe des pieds."]
+    }},
+
+  "0175": {"floor": true, "pop": 1, "en": "Cable crunch", "fr": "Crunch à la poulie haute",
+    "mistakes": {
+      "en": ["Pulling with your arms. Your hands stay by your head; your abs do the bending.", "Sitting back on your heels. Your hips stay still."],
+      "fr": ["Tirer avec les bras. Les mains restent près de la tête, ce sont les abdos qui enroulent.", "S'asseoir sur les talons. Les hanches ne bougent pas."]
+    }},
+  "0595": {"pop": 2, "en": "Ab crunch machine", "fr": "Crunch à la machine",
+    "mistakes": {
+      "en": ["Pushing with your arms or legs. Curl your chest down towards your hips."],
+      "fr": ["Pousser avec les bras ou les jambes. Enroule la poitrine vers les hanches."]
+    }},
+  "2135": {"pop": 3, "en": "Plank", "fr": "Gainage (planche)",
+    "mistakes": {
+      "en": ["Hips sagging or sticking up. Keep a straight line from head to heels.", "Holding your breath. Breathe slowly.", "The weight plate is optional: start without it."],
+      "fr": ["Hanches qui tombent ou qui montent. Garde une ligne droite de la tête aux talons.", "Bloquer la respiration. Respire lentement.", "Le disque sur le dos est facultatif : commence sans."]
+    }},
+  "0274": {"pop": 4, "en": "Crunch", "fr": "Crunch",
+    "mistakes": {
+      "en": ["Pulling on your neck. Your hands only support your head.", "Sitting all the way up. Lift only your shoulder blades."],
+      "fr": ["Tirer sur la nuque. Les mains soutiennent seulement la tête.", "Se relever complètement. Décolle seulement les omoplates."]
+    }},
+  "0276": {"pop": 5, "en": "Dead bug", "fr": "Dead bug"},
+  "0472": {"pop": 6, "en": "Hanging leg raise", "fr": "Relevé de jambes suspendu"},
+  "2963": {"pop": 7, "en": "Captain's chair leg raise", "fr": "Relevé de jambes à la chaise romaine",
+    "mistakes": {
+      "en": ["Swinging your legs. Lift and lower slowly.", "Too hard with straight legs? Bend your knees."],
+      "fr": ["Balancer les jambes. Monte et descends lentement.", "Trop dur jambes tendues ? Plie les genoux."]
+    }},
+  "0687": {"pop": 8, "en": "Russian twist", "fr": "Rotation russe (russian twist)", "tp": "none"},
+  "0620": {"pop": 9, "en": "Lying leg raise", "fr": "Relevé de jambes allongé"},
+  "0489": {"pop": 10, "en": "Back extension", "fr": "Extension lombaire",
+    "mistakes": {
+      "en": ["Swinging up fast and over-arching at the top. Come up until your body is straight, no further."],
+      "fr": ["Remonter vite et trop cambrer en haut. Remonte jusqu'à ce que le corps soit droit, pas plus."]
+    }},
+  "0573": {"pop": 11, "en": "Machine back extension", "fr": "Extension lombaire à la machine"},
+
+  "3666": {"pop": 1, "en": "Incline treadmill walk", "fr": "Marche inclinée sur tapis",
+    "mistakes": {
+      "en": ["Holding on to the handrails. It makes the walk much easier; let go if you can.", "Starting too steep. Begin around 5–8% incline and build up."],
+      "fr": ["Se tenir aux rampes. C'est beaucoup plus facile ainsi ; lâche-les si tu peux.", "Commencer trop incliné. Débute vers 5–8 % et augmente peu à peu."]
+    }},
+  "0798": {"pop": 2, "en": "Exercise bike", "fr": "Vélo d'appartement",
+    "mistakes": {
+      "en": ["Seat too low. Your knee should be only slightly bent at the bottom of the pedal stroke."],
+      "fr": ["Selle trop basse. Le genou doit être juste un peu plié en bas du coup de pédale."]
+    }},
+  "2141": {"pop": 3, "en": "Elliptical trainer", "fr": "Vélo elliptique"},
+  "2311": {"pop": 4, "en": "Stair climber", "fr": "Simulateur d'escalier"},
+  "0630": {"pop": 5, "en": "Mountain climber", "fr": "Mountain climber"},
+  "1160": {"pop": 6, "en": "Burpee", "fr": "Burpee"},
+  "2612": {"pop": 7, "en": "Jump rope", "fr": "Corde à sauter"},
+  "0549": {"pop": 8, "en": "Kettlebell swing", "fr": "Swing kettlebell",
+    "mistakes": {
+      "en": ["Squatting the weight up. The power comes from snapping your hips forward.", "Lifting with your arms. They just guide the kettlebell."],
+      "fr": ["Faire un squat. La force vient de la poussée des hanches vers l'avant.", "Monter avec les bras. Ils guident seulement la kettlebell."]
+    }},
+  "2133": {"pop": 9, "en": "Farmer's walk", "fr": "Marche du fermier", "tp": "none"},
+
+  "3220": {"en": "Jumping jacks", "fr": "Jumping jacks",
+    "steps": {
+      "en": ["Stand tall with your feet together and your arms by your sides.", "Jump your feet apart and lift your arms out to the sides.", "Jump back to the start.", "Keep an easy, steady rhythm and land softly on the balls of your feet."],
+      "fr": ["Tiens-toi droit, pieds joints, bras le long du corps.", "Saute en écartant les pieds et en levant les bras sur les côtés.", "Reviens d'un saut à la position de départ.", "Garde un rythme facile et régulier, et atterris en douceur sur l'avant des pieds."]
+    }},
+  "1167": {"en": "Chest opener", "fr": "Ouverture de la poitrine",
+    "steps": {
+      "en": ["Stand tall, arms out to the sides at shoulder height.", "Swing your arms forward and cross them in front of your chest.", "Swing them back open as far as is comfortable, palms forward: you feel your chest stretch.", "To warm up, keep swinging, a little wider each time. After a workout, hold the open position for 20–30 seconds."],
+      "fr": ["Tiens-toi droit, bras tendus sur les côtés à hauteur d'épaules.", "Ramène les bras devant toi et croise-les devant la poitrine.", "Ouvre-les à nouveau aussi loin que c'est confortable, paumes vers l'avant : tu sens la poitrine s'étirer.", "Pour t'échauffer, enchaîne en ouvrant un peu plus à chaque fois. Après la séance, tiens la position ouverte 20 à 30 secondes."]
+    }},
+  "3021": {"en": "Scapula push-up", "fr": "Pompe scapulaire",
+    "steps": {
+      "en": ["Start in a high plank: hands under your shoulders, arms straight, body in a straight line.", "Keep your arms straight and let your chest sink a little, so your shoulder blades come together.", "Push the floor away so your shoulder blades spread apart and your upper back rounds slightly.", "Move slowly. Only your shoulder blades move: your elbows stay straight."],
+      "fr": ["Mets-toi en planche haute : mains sous les épaules, bras tendus, corps bien aligné.", "Garde les bras tendus et laisse la poitrine descendre un peu : tes omoplates se rapprochent.", "Repousse le sol pour écarter les omoplates : le haut du dos s'arrondit légèrement.", "Va lentement. Seules les omoplates bougent : les coudes restent tendus."]
+    }},
+  "1365": {"en": "Upper back stretch", "fr": "Étirement du haut du dos",
+    "steps": {
+      "en": ["Stand tall and stretch your arms out in front of you, fingers interlaced.", "Push your hands forward and round your upper back, as if hugging a big ball.", "Let your head drop slightly and feel the stretch between your shoulder blades.", "Hold and breathe slowly."],
+      "fr": ["Tiens-toi droit, bras tendus devant toi, doigts croisés.", "Pousse les mains vers l'avant et arrondis le haut du dos, comme si tu enlaçais un gros ballon.", "Laisse la tête descendre un peu et sens l'étirement entre les omoplates.", "Tiens la position en respirant lentement."]
+    }},
+  "1604": {"en": "World's greatest stretch", "fr": "Le meilleur étirement du monde"},
+  "0257": {"en": "Knee circles", "fr": "Cercles de genoux",
+    "steps": {
+      "en": ["Stand with your feet together and your hands on your hips.", "Bend your knees slightly.", "Draw slow circles with your knees, one way, then the other.", "Keep the circles small and comfortable."],
+      "fr": ["Tiens-toi debout, pieds joints, mains sur les hanches.", "Fléchis légèrement les genoux.", "Dessine des cercles lents avec les genoux, dans un sens puis dans l'autre.", "Garde des cercles petits et confortables."]
+    }},
+  "1346": {"en": "Kneeling lat stretch", "fr": "Étirement des dorsaux à genoux",
+    "steps": {
+      "en": ["Start on all fours, hands under your shoulders, knees under your hips.", "Sit your hips back toward your heels and walk your hands forward.", "Let your chest sink toward the floor, arms long.", "Hold and breathe slowly. To stretch one side more, walk both hands a little to the other side."],
+      "fr": ["Mets-toi à quatre pattes, mains sous les épaules, genoux sous les hanches.", "Recule les fesses vers les talons et avance les mains devant toi.", "Laisse la poitrine descendre vers le sol, bras allongés.", "Tiens en respirant lentement. Pour étirer un côté davantage, décale les deux mains vers l'autre côté."]
+    }},
+  "0669": {"en": "Cross-body shoulder stretch", "fr": "Étirement de l'épaule, bras croisé"},
+  "0613": {"en": "Lying quad stretch", "fr": "Étirement des quadriceps allongé",
+    "steps": {
+      "en": ["Lie on your front, forehead resting on one arm.", "Bend one knee and take hold of that ankle with your hand.", "Gently pull your heel toward your bottom, keeping your hips on the floor.", "Hold, then switch legs."],
+      "fr": ["Allonge-toi sur le ventre, le front posé sur un bras.", "Plie un genou et attrape la cheville avec ta main.", "Tire doucement le talon vers les fesses, en gardant les hanches au sol.", "Tiens, puis change de jambe."]
+    }},
+  "1576": {"en": "Lying hamstring stretch", "fr": "Étirement des ischios allongé"},
+  "1424": {"en": "Seated glute stretch", "fr": "Étirement des fessiers assis",
+    "steps": {
+      "en": ["Sit on the floor with both legs straight.", "Bend one knee and cross that foot over the straight leg.", "Hug the bent knee and pull it gently toward the opposite shoulder.", "Sit tall and hold, then switch sides."],
+      "fr": ["Assieds-toi au sol, les deux jambes tendues.", "Plie un genou et passe ce pied par-dessus la jambe tendue.", "Enlace le genou plié et ramène-le doucement vers l'épaule opposée.", "Garde le dos droit et tiens, puis change de côté."]
+    }},
+  "1377": {"en": "Calf stretch against a wall", "fr": "Étirement des mollets contre le mur"},
+  "1419": {"en": "Lying twist", "fr": "Torsion allongée",
+    "steps": {
+      "en": ["Lie on your back, arms out to the sides, legs straight.", "Lift one leg and bring it across your body toward the floor on the other side.", "Keep both shoulders on the floor: you feel the stretch in your lower back and hip.", "Hold, then switch sides."],
+      "fr": ["Allonge-toi sur le dos, bras écartés sur les côtés, jambes tendues.", "Lève une jambe et fais-la passer par-dessus l'autre, vers le sol de l'autre côté.", "Garde les deux épaules au sol : tu sens l'étirement dans le bas du dos et la hanche.", "Tiens, puis change de côté."]
+    }},
+  "0794": {"en": "Standing side stretch", "fr": "Étirement latéral debout",
+    "steps": {
+      "en": ["Stand with your feet hip-width apart.", "Raise one arm over your head.", "Lean gently to the opposite side until you feel a stretch along your side.", "Hold, then switch sides."],
+      "fr": ["Tiens-toi debout, pieds écartés de la largeur des hanches.", "Lève un bras au-dessus de la tête.", "Penche-toi doucement du côté opposé jusqu'à sentir l'étirement sur le flanc.", "Tiens, puis change de côté."]
+    }},
+  "1585": {"en": "Standing hamstring stretch", "fr": "Étirement des ischios debout",
+    "steps": {
+      "en": ["Stand tall and put one foot half a step in front of you, heel down.", "Keep that leg straight and bend the back knee a little.", "Hinge forward at the hips with a flat back, hands sliding down the front leg, until you feel the back of the thigh.", "Hold and breathe slowly, then switch legs."],
+      "fr": ["Tiens-toi droit et pose un pied un demi-pas devant toi, talon au sol.", "Garde cette jambe tendue et plie un peu le genou arrière.", "Penche-toi en avant depuis les hanches, dos plat, mains qui glissent le long de la jambe avant, jusqu'à sentir l'arrière de la cuisse.", "Tiens en respirant lentement, puis change de jambe."]
+    }},
+  "1687": {"en": "Step-back hip flexor stretch", "fr": "Étirement des hanches en fente arrière", "k": "stretch",
+    "steps": {
+      "en": ["Stand tall, feet hip-width apart.", "Take a long step back with one foot and stay on the ball of that foot. Bend the front knee a little.", "Squeeze your bottom and reach both arms up: you feel the stretch at the front of the back hip and thigh.", "Hold and breathe slowly, then step back with the other leg."],
+      "fr": ["Tiens-toi droit, pieds écartés de la largeur des hanches.", "Fais un grand pas en arrière et reste sur l'avant de ce pied. Plie un peu le genou avant.", "Serre les fessiers et tends les deux bras vers le haut : tu sens l'étirement à l'avant de la hanche et de la cuisse arrière.", "Tiens en respirant lentement, puis recule l'autre jambe."]
+    }},
+  "0710": {"en": "Lying side leg raise", "fr": "Élévation latérale de la jambe allongé", "floor": true,
+    "steps": {
+      "en": ["Lie on your side, legs straight and stacked, head resting on your lower arm.", "Put your top hand on the floor in front of you for balance.", "Lift your top leg as high as is comfortable, toes pointing forward.", "Lower it slowly, then switch sides after your reps."],
+      "fr": ["Allonge-toi sur le côté, jambes tendues l'une sur l'autre, tête posée sur le bras du dessous.", "Pose la main du dessus au sol devant toi pour l'équilibre.", "Lève la jambe du dessus aussi haut que c'est confortable, orteils vers l'avant.", "Redescends lentement, puis change de côté après tes répétitions."]
+    }},
+  "3636": {"en": "High knees against a wall", "fr": "Montées de genoux contre le mur", "jump": false},
+  "1430": {"jump": false},
+  "1005": {"floor": false},
+  "1007": {"floor": false},
+  "1387": {"floor": false}
+}

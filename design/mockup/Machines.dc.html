@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Exercises by machine</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Barlow:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0F1113}
+a{color:#C8F03C}a:hover{color:#E1FF7A}
+button,input{font-family:inherit}
+</style>
+</helmet>
+<div style="width: 390px; height: 1010px; box-sizing: border-box; background: #0F1113; color: #F2F3F1; font-family: 'Barlow', sans-serif; display: flex; flex-direction: column">
+  <div style="flex: 1; display: flex; flex-direction: column; padding: 20px 20px 16px; min-height: 0">
+    <h1 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 36px; line-height: 1.05">Exercises</h1>
+
+    <nav aria-label="Browse exercises" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; margin-top: 14px; padding: 4px; border-radius: 14px; background: #181B1F">
+      <a href="Library.dc.html" style="height: 40px; border-radius: 10px; color: #9BA3AB; font-size: 15px; font-weight: 600; display: flex; align-items: center; justify-content: center; text-decoration: none">By muscle</a>
+      <span aria-current="page" style="height: 40px; border-radius: 10px; background: #2C3136; color: #F2F3F1; font-size: 15px; font-weight: 700; display: flex; align-items: center; justify-content: center">By machine</span>
+    </nav>
+
+    <div style="display: flex; gap: 8px; margin: 12px -20px 0; padding: 0 20px; overflow-x: auto; white-space: nowrap">
+      <button type="button" aria-pressed="true" style="flex-shrink: 0; height: 40px; padding: 0 16px; border-radius: 20px; border: none; background: {{accent}}; color: #12150A; font-size: 14px; font-weight: 700; cursor: pointer">All</button>
+      <button type="button" aria-pressed="false" style="flex-shrink: 0; height: 40px; padding: 0 16px; border-radius: 20px; border: none; background: #181B1F; color: #F2F3F1; font-size: 14px; font-weight: 600; cursor: pointer">Upper body</button>
+      <button type="button" aria-pressed="false" style="flex-shrink: 0; height: 40px; padding: 0 16px; border-radius: 20px; border: none; background: #181B1F; color: #F2F3F1; font-size: 14px; font-weight: 600; cursor: pointer">Lower body</button>
+      <button type="button" aria-pressed="false" style="flex-shrink: 0; height: 40px; padding: 0 16px; border-radius: 20px; border: none; background: #181B1F; color: #F2F3F1; font-size: 14px; font-weight: 600; cursor: pointer">Cable stations</button>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 16px">
+      <a href="Exercise.dc.html" style="display: flex; flex-direction: column; border-radius: 16px; background: #181B1F; overflow: hidden; color: #F2F3F1; text-decoration: none">
+        <div role="img" aria-label="Lat pulldown machine photo" style="height: 118px; background: #262A30; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; color: #848C94">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2"></rect><circle cx="9" cy="10" r="1.6"></circle><path d="M20.5 16l-5-5-8 8.5"></path></svg>
+          <span style="font-size: 11px; font-weight: 600">[machine photo]</span>
+        </div>
+        <div style="padding: 10px 12px 12px">
+          <div style="font-size: 15px; font-weight: 600; line-height: 1.2">Lat pulldown</div>
+          <div style="font-size: 12px; color: #9BA3AB; margin-top: 2px">Back · biceps</div>
+        </div>
+      </a>
+      <button type="button" style="display: flex; flex-direction: column; padding: 0; border: none; border-radius: 16px; background: #181B1F; overflow: hidden; color: #F2F3F1; text-align: left; cursor: pointer">
+        <div role="img" aria-label="Seated cable row machine photo" style="width: 100%; height: 118px; background: #262A30; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; color: #848C94">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2"></rect><circle cx="9" cy="10" r="1.6"></circle><path d="M20.5 16l-5-5-8 8.5"></path></svg>
+          <span style="font-size: 11px; font-weight: 600">[machine photo]</span>
+        </div>
+        <div style="padding: 10px 12px 12px">
+          <div style="font-size: 15px; font-weight: 600; line-height: 1.2">Seated cable row</div>
+          <div style="font-size: 12px; color: #9BA3AB; margin-top: 2px">Back · rear shoulders</div>
+        </div>
+      </button>
+      <button type="button" style="display: flex; flex-direction: column; padding: 0; border: none; border-radius: 16px; background: #181B1F; overflow: hidden; color: #F2F3F1; text-align: left; cursor: pointer">
+        <div role="img" aria-label="Chest press machine photo" style="width: 100%; height: 118px; background: #262A30; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; color: #848C94">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2"></rect><circle cx="9" cy="10" r="1.6"></circle><path d="M20.5 16l-5-5-8 8.5"></path></svg>
+          <span style="font-size: 11px; font-weight: 600">[machine photo]</span>
+        </div>
+        <div style="padding: 10px 12px 12px">
+          <div style="font-size: 15px; font-weight: 600; line-height: 1.2">Chest press</div>
+          <div style="font-size: 12px; color: #9BA3AB; margin-top: 2px">Chest · triceps</div>
+        </div>
+      </button>
+      <button type="button" style="display: flex; flex-direction: column; padding: 0; border: none; border-radius: 16px; background: #181B1F; overflow: hidden; color: #F2F3F1; text-align: left; cursor: pointer">
+        <div role="img" aria-label="Pec deck machine photo" style="width: 100%; height: 118px; background: #262A30; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; color: #848C94">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2"></rect><circle cx="9" cy="10" r="1.6"></circle><path d="M20.5 16l-5-5-8 8.5"></path></svg>
+          <span style="font-size: 11px; font-weight: 600">[machine photo]</span>
+        </div>
+        <div style="padding: 10px 12px 12px">
+          <div style="font-size: 15px; font-weight: 600; line-height: 1.2">Pec deck (chest fly)</div>
+          <div style="font-size: 12px; color: #9BA3AB; margin-top: 2px">Chest</div>
+        </div>
+      </button>
+      <button type="button" style="display: flex; flex-direction: column; padding: 0; border: none; border-radius: 16px; background: #181B1F; overflow: hidden; color: #F2F3F1; text-align: left; cursor: pointer">
+        <div role="img" aria-label="Shoulder press machine photo" style="width: 100%; height: 118px; background: #262A30; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; color: #848C94">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2"></rect><circle cx="9" cy="10" r="1.6"></circle><path d="M20.5 16l-5-5-8 8.5"></path></svg>
+          <span style="font-size: 11px; font-weight: 600">[machine photo]</span>
+        </div>
+        <div style="padding: 10px 12px 12px">
+          <div style="font-size: 15px; font-weight: 600; line-height: 1.2">Shoulder press</div>
+          <div style="font-size: 12px; color: #9BA3AB; margin-top: 2px">Shoulders · triceps</div>
+        </div>
+      </button>
+      <button type="button" style="display: flex; flex-direction: column; padding: 0; border: none; border-radius: 16px; background: #181B1F; overflow: hidden; color: #F2F3F1; text-align: left; cursor: pointer">
+        <div role="img" aria-label="Leg press machine photo" style="width: 100%; height: 118px; background: #262A30; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; color: #848C94">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2"></rect><circle cx="9" cy="10" r="1.6"></circle><path d="M20.5 16l-5-5-8 8.5"></path></svg>
+          <span style="font-size: 11px; font-weight: 600">[machine photo]</span>
+        </div>
+        <div style="padding: 10px 12px 12px">
+          <div style="font-size: 15px; font-weight: 600; line-height: 1.2">Leg press</div>
+          <div style="font-size: 12px; color: #9BA3AB; margin-top: 2px">Quads · glutes</div>
+        </div>
+      </button>
+      <button type="button" style="display: flex; flex-direction: column; padding: 0; border: none; border-radius: 16px; background: #181B1F; overflow: hidden; color: #F2F3F1; text-align: left; cursor: pointer">
+        <div role="img" aria-label="Leg extension machine photo" style="width: 100%; height: 118px; background: #262A30; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; color: #848C94">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2"></rect><circle cx="9" cy="10" r="1.6"></circle><path d="M20.5 16l-5-5-8 8.5"></path></svg>
+          <span style="font-size: 11px; font-weight: 600">[machine photo]</span>
+        </div>
+        <div style="padding: 10px 12px 12px">
+          <div style="font-size: 15px; font-weight: 600; line-height: 1.2">Leg extension</div>
+          <div style="font-size: 12px; color: #9BA3AB; margin-top: 2px">Quads</div>
+        </div>
+      </button>
+      <button type="button" style="display: flex; flex-direction: column; padding: 0; border: none; border-radius: 16px; background: #181B1F; overflow: hidden; color: #F2F3F1; text-align: left; cursor: pointer">
+        <div role="img" aria-label="Lying leg curl machine photo" style="width: 100%; height: 118px; background: #262A30; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; color: #848C94">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2"></rect><circle cx="9" cy="10" r="1.6"></circle><path d="M20.5 16l-5-5-8 8.5"></path></svg>
+          <span style="font-size: 11px; font-weight: 600">[machine photo]</span>
+        </div>
+        <div style="padding: 10px 12px 12px">
+          <div style="font-size: 15px; font-weight: 600; line-height: 1.2">Lying leg curl</div>
+          <div style="font-size: 12px; color: #9BA3AB; margin-top: 2px">Hamstrings</div>
+        </div>
+      </button>
+    </div>
+  </div>
+
+  <nav aria-label="Main" style="height: 72px; flex-shrink: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid #23272C; background: #14171A">
+    <a href="Today.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #8C949C; font-size: 12px; font-weight: 600">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5v11M17.5 6.5v11M3.5 9v6M20.5 9v6M6.5 12h11"></path></svg>
+      <span>Today</span>
+    </a>
+    <a href="Plan.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #8C949C; font-size: 12px; font-weight: 600">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg>
+      <span>Plan</span>
+    </a>
+    <a href="Library.dc.html" aria-current="page" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: {{accent}}; font-size: 12px; font-weight: 700">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1.5"></rect><rect x="13" y="4" width="7" height="7" rx="1.5"></rect><rect x="4" y="13" width="7" height="7" rx="1.5"></rect><rect x="13" y="13" width="7" height="7" rx="1.5"></rect></svg>
+      <span>Exercises</span>
+    </a>
+    <a href="Progress.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #8C949C; font-size: 12px; font-weight: 600">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16"></path><path d="M5 15l4-4 3 3 6-7"></path><path d="M14 7h4v4"></path></svg>
+      <span>Progress</span>
+    </a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#C8F03C","options":["#C8F03C","#FF7A3D","#3DD9EB","#B69CFF"]},"$preview":{"width":390,"height":1010}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { accent: this.props.accent ?? '#C8F03C' };
+  }
+}
+</script>
+</body>
+</html>

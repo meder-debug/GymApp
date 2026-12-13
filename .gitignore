@@ -1,0 +1,4 @@
+.cache/
+*.apk
+.serena/
+__pycache__/

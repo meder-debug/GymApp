@@ -1,0 +1,107 @@
+[
+  {
+    "id": "long-bar",
+    "name": {
+      "en": "Long bar (lat bar)",
+      "fr": "Barre longue (barre de tirage)"
+    },
+    "look": {
+      "en": "A long bar, about 1.2 m, with both ends bent down and a clip in the middle. It usually hangs on the lat pulldown.",
+      "fr": "Une longue barre d'environ 1,2 m, les deux bouts recourbés vers le bas, avec un mousqueton au milieu. Elle est en général accrochée au tirage vertical."
+    },
+    "use": {
+      "en": "Pulldowns: hands wider than your shoulders and palms facing away work the width of your back. Palms facing you, hands at shoulder width, brings in the biceps more. Also wide-grip seated rows.",
+      "fr": "Les tirages : mains plus larges que les épaules, paumes vers l'avant, pour la largeur du dos. Paumes vers toi, mains à largeur d'épaules, les biceps travaillent davantage. Aussi pour le rowing assis prise large."
+    }
+  },
+  {
+    "id": "close-grip",
+    "name": {
+      "en": "V-handle (close grip)",
+      "fr": "Poignée en V (prise serrée)"
+    },
+    "look": {
+      "en": "A small metal triangle: the cable clips to the point, and two handles sit side by side at the bottom. This is the \"V shape\" you see on the seated row. Some gyms call it a V-bar.",
+      "fr": "Un petit triangle en métal : le câble s'accroche à la pointe, et deux poignées sont côte à côte en bas. C'est la forme en « V » que tu vois sur le rowing assis."
+    },
+    "use": {
+      "en": "Seated cable row (its usual handle) and close-grip pulldowns. Your palms face each other, which is easy on the wrists and shoulders and works the middle of the back.",
+      "fr": "Le rowing assis à la poulie (sa poignée habituelle) et le tirage prise serrée. Tes paumes se font face : c'est doux pour les poignets et les épaules, et ça travaille le milieu du dos."
+    }
+  },
+  {
+    "id": "v-bar",
+    "name": {
+      "en": "Angled pushdown bar",
+      "fr": "Barre coudée (triceps)"
+    },
+    "look": {
+      "en": "A short bar bent down on both sides like an upside-down V, with the clip at the top of the V.",
+      "fr": "Une barre courte, coudée vers le bas des deux côtés comme un V à l'envers, avec le mousqueton à la pointe."
+    },
+    "use": {
+      "en": "Triceps pushdowns. The angle keeps your wrists in a natural position. If the gym doesn't have one, the short bar or the rope does the same job.",
+      "fr": "Les extensions des triceps à la poulie haute (pushdown). L'angle garde tes poignets dans une position naturelle. Si la salle n'en a pas, la barre courte ou la corde font le même travail."
+    }
+  },
+  {
+    "id": "short-bar",
+    "name": {
+      "en": "Short bar (straight or EZ)",
+      "fr": "Barre courte (droite ou EZ)"
+    },
+    "look": {
+      "en": "A bar about 50 cm long, straight or wavy (the EZ version), often with a swivel in the middle where it clips on.",
+      "fr": "Une barre d'environ 50 cm, droite ou ondulée (la version EZ), souvent avec un pivot au milieu, là où elle s'accroche."
+    },
+    "use": {
+      "en": "Triceps pushdowns, cable curls, upright rows and straight-arm pulldowns. The wavy EZ bar is easier on the wrists: use whichever is free.",
+      "fr": "Les extensions des triceps, les curls à la poulie, le tirage menton et le pull-over à la poulie. La barre EZ ondulée est plus douce pour les poignets : prends celle qui est libre."
+    }
+  },
+  {
+    "id": "rope",
+    "name": {
+      "en": "Rope",
+      "fr": "Corde"
+    },
+    "look": {
+      "en": "Two short, thick ropes joined at a clip, with a rubber knob at each end.",
+      "fr": "Deux cordes courtes et épaisses reliées par un mousqueton, avec un embout en caoutchouc à chaque bout."
+    },
+    "use": {
+      "en": "Triceps pushdowns and overhead extensions, face pulls, hammer curls and cable crunches. Hold just above the knobs and pull the ends apart at the end of each rep.",
+      "fr": "Les extensions des triceps (vers le bas ou au-dessus de la tête), le face pull, les curls marteau et le crunch à la poulie. Tiens la corde juste au-dessus des embouts et écarte les bouts en fin de mouvement."
+    }
+  },
+  {
+    "id": "single-handle",
+    "name": {
+      "en": "Single handle (D-handle)",
+      "fr": "Poignée simple (poignée en D)"
+    },
+    "look": {
+      "en": "A loop with one rubber grip, for one hand. Gyms keep a pair of them by the cable towers.",
+      "fr": "Une boucle avec une seule poignée en caoutchouc, pour une main. Les salles en ont souvent une paire près des tours à poulies."
+    },
+    "use": {
+      "en": "One arm at a time: lateral raises, one-arm rows and curls. With one in each hand on two towers: chest flies and crossovers.",
+      "fr": "Un bras à la fois : élévations latérales, rowing et curl à un bras. Une dans chaque main sur deux tours : écartés et vis-à-vis pour les pectoraux."
+    }
+  },
+  {
+    "id": "ankle-strap",
+    "name": {
+      "en": "Ankle strap",
+      "fr": "Sangle de cheville"
+    },
+    "look": {
+      "en": "A padded cuff with a velcro strap and a metal ring.",
+      "fr": "Un bracelet rembourré avec une fermeture velcro et un anneau en métal."
+    },
+    "use": {
+      "en": "Wrap it around your ankle and clip the ring to the lowest pulley: glute kickbacks, and moving your leg in or out for the inner and outer thighs.",
+      "fr": "Serre-le autour de la cheville et accroche l'anneau à la poulie la plus basse : kickbacks pour les fessiers, et mouvements de la jambe vers l'intérieur ou l'extérieur pour les cuisses."
+    }
+  }
+]
